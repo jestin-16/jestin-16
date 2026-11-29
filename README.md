@@ -24,7 +24,9 @@
   <img src="assets/brain.gif" width="90" alt="Animated brain representing creativity and problem solving" />
 </div> -->
 
----
+<div align="center">
+  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+</div>
 
 <!-- ═══════════════════════════ ABOUT ME ═══════════════════════════ -->
 
@@ -34,7 +36,7 @@
 
 <table width="100%">
 <tr>
-<td width="68%" valign="middle">
+<td width="58%" valign="middle">
 
 Hi! I'm **Jestin Shaji**, a software developer from Kerala, India, currently pursuing my **MCA**.
 
@@ -48,9 +50,9 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 - 🚀 Open to **internships, collaborations & open-source**
 
 </td>
-<td width="32%" align="center" valign="middle">
+<td width="42%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="210" alt="Coding animation" />
+<img src="assets/ascii-terminal.svg" width="100%" alt="Minimal ASCII terminal card" />
 
 </td>
 </tr>
@@ -203,7 +205,9 @@ A barcode-based attendance management system that aims to reduce manual work and
 </tr>
 </table>
 
----
+<div align="center">
+  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+</div>
 
 <!-- ═══════════════════════════ GITHUB ANALYTICS ═══════════════════════════ -->
 
@@ -302,7 +306,9 @@ A barcode-based attendance management system that aims to reduce manual work and
 
 </div>
 
----
+<div align="center">
+  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+</div>
 
 <!-- ═══════════════════════════ CONNECT & FOOTER ═══════════════════════════ -->
 
@@ -336,7 +342,7 @@ Open to internships, interesting projects, open-source contributions, and opport
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Thanks+for+Visiting!;See+You+Again+%F0%9F%91%8B;Happy+Coding+%F0%9F%9A%80" alt="Thanks for visiting animation" />
+<img src="assets/ascii-footer.svg" width="82%" alt="Minimal ASCII footer terminal prompt" />
 
 <br/><br/>
 
