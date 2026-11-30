@@ -58,7 +58,9 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 </tr>
 </table>
 
----
+<div align="center">
+  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Animated ASCII wave divider" />
+</div>
 
 <!-- ═══════════════════════════ CURRENT FOCUS ═══════════════════════════ -->
 
@@ -92,6 +94,10 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 </td>
 </tr>
 </table>
+
+<div align="center">
+  <img src="assets/ascii-focus-pipeline.svg" width="94%" alt="Animated ASCII backend architecture and data-flow pipeline" />
+</div>
 
 ---
 
@@ -141,6 +147,10 @@ A barcode-based attendance management system that aims to reduce manual work and
 </td>
 </tr>
 </table>
+
+<div align="center">
+  <img src="assets/ascii-projects-board.svg" width="94%" alt="Animated ASCII git graph and project build matrix" />
+</div>
 
 ---
 
@@ -277,7 +287,9 @@ A barcode-based attendance management system that aims to reduce manual work and
 
 </div>
 
----
+<div align="center">
+  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Animated ASCII wave divider" />
+</div>
 
 <!-- ═══════════════════════════ OFF THE CLOCK ═══════════════════════════ -->
 
@@ -303,6 +315,10 @@ A barcode-based attendance management system that aims to reduce manual work and
 </td>
 </tr>
 </table>
+
+<br/>
+
+<img src="assets/ascii-equalizer.svg" width="84%" alt="Animated ASCII coffee mug and lo-fi audio equalizer" />
 
 </div>
 
