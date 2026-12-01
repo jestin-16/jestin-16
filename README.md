@@ -25,6 +25,12 @@
 </div> -->
 
 <div align="center">
+  <img src="assets/ascii-knight.svg" width="84%" alt="Animated ASCII knight patrolling in a terminal card" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
 </div>
 
