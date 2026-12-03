@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 116" width="760" height="116" role="img" aria-label="Animated ASCII coffee mug and lo-fi audio equalizer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 116" width="760" height="116" role="img" aria-label="Butterfly Mansion animated ASCII green tea cup and lo-fi audio equalizer">
   <style>
     .mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -11,12 +11,13 @@
     .prompt { fill: #3fb950; font-weight: 600; }
     .cmd { fill: #e6edf3; font-weight: 600; }
     .accent { fill: #58a6ff; font-weight: 600; }
+    .crimson { fill: #ff7b72; font-weight: 600; }
     .sub { fill: #79c0ff; }
     .amber { fill: #ffa657; }
     .muted { fill: #8b949e; }
     .dim { fill: #30363d; }
 
-    /* Coffee steam animation */
+    /* Tea steam animation */
     .steam1 { fill: #8b949e; animation: rise1 2.6s ease-in-out infinite; }
     .steam2 { fill: #8b949e; animation: rise2 2.6s ease-in-out infinite 1.3s; }
     @keyframes rise1 {
@@ -75,11 +76,11 @@
   <!-- Card Frame -->
   <rect x="1" y="1" width="758" height="114" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
 
-  <!-- Left: ASCII Steaming Coffee Mug -->
+  <!-- Left: ASCII Steaming Matcha / Tea Cup -->
   <g transform="translate(28, 0)">
     <text x="0" y="25" xml:space="preserve" class="cup steam1">  ( (   </text>
     <text x="0" y="38" xml:space="preserve" class="cup steam2">   ) )  </text>
-    <text x="0" y="52" xml:space="preserve" class="cup amber">........</text>
+    <text x="0" y="52" xml:space="preserve" class="cup prompt">........</text>
     <text x="0" y="66" xml:space="preserve" class="cup muted">|      |]</text>
     <text x="0" y="80" xml:space="preserve" class="cup muted">\      /</text>
     <text x="0" y="94" xml:space="preserve" class="cup muted"> `----'</text>
@@ -88,130 +89,116 @@
   <!-- Vertical separator -->
   <line x1="122" y1="18" x2="122" y2="98" stroke="#21262d" stroke-width="1" stroke-dasharray="2 4"/>
 
-  <!-- Center: 14-Column ASCII Spectrum Equalizer (x=144..378) -->
-  <!-- Row 5 (Peak) y=28, Row 4 y=42, Row 3 y=56, Row 2 y=70, Row 1 (Base) y=84 -->
+  <!-- Center: 13-Column Water & Hinokami Spectrum Equalizer -->
   <g text-anchor="middle" class="mono">
-    <!-- Col 1 -->
-    <text x="148" y="28" class="prompt pkA">▪</text>
+    <text x="148" y="28" class="crimson pkA">▪</text>
     <text x="148" y="42" class="sub eqA">▄</text>
     <text x="148" y="56" class="accent eqA">█</text>
     <text x="148" y="70" class="accent">█</text>
     <text x="148" y="84" class="accent">█</text>
 
-    <!-- Col 2 -->
     <text x="166" y="28" class="prompt pkB">▪</text>
     <text x="166" y="42" class="sub eqB">▄</text>
     <text x="166" y="56" class="accent eqB">█</text>
     <text x="166" y="70" class="accent eqA">█</text>
     <text x="166" y="84" class="accent">█</text>
 
-    <!-- Col 3 -->
-    <text x="184" y="28" class="prompt pkC">▪</text>
-    <text x="184" y="42" class="sub eqC">▄</text>
-    <text x="184" y="56" class="accent eqC">█</text>
-    <text x="184" y="70" class="accent">█</text>
-    <text x="184" y="84" class="accent">█</text>
+    <text x="184" y="28" class="crimson pkC">▪</text>
+    <text x="184" y="42" class="amber eqC">▄</text>
+    <text x="184" y="56" class="crimson eqC">█</text>
+    <text x="184" y="70" class="crimson">█</text>
+    <text x="184" y="84" class="crimson">█</text>
 
-    <!-- Col 4 -->
     <text x="202" y="28" class="prompt pkD">▪</text>
     <text x="202" y="42" class="sub pkD">▄</text>
     <text x="202" y="56" class="accent eqD">█</text>
     <text x="202" y="70" class="accent eqC">█</text>
     <text x="202" y="84" class="accent">█</text>
 
-    <!-- Col 5 -->
-    <text x="220" y="28" class="prompt pkE">▪</text>
-    <text x="220" y="42" class="sub eqE">▄</text>
-    <text x="220" y="56" class="accent eqE">█</text>
-    <text x="220" y="70" class="accent">█</text>
-    <text x="220" y="84" class="accent">█</text>
+    <text x="220" y="28" class="crimson pkE">▪</text>
+    <text x="220" y="42" class="amber eqE">▄</text>
+    <text x="220" y="56" class="crimson eqE">█</text>
+    <text x="220" y="70" class="crimson">█</text>
+    <text x="220" y="84" class="crimson">█</text>
 
-    <!-- Col 6 -->
     <text x="238" y="28" class="prompt pkF">▪</text>
     <text x="238" y="42" class="sub pkF">▄</text>
     <text x="238" y="56" class="accent eqF">█</text>
     <text x="238" y="70" class="accent eqE">█</text>
     <text x="238" y="84" class="accent">█</text>
 
-    <!-- Col 7 -->
-    <text x="256" y="28" class="prompt pkC">▪</text>
+    <text x="256" y="28" class="crimson pkC">▪</text>
     <text x="256" y="42" class="sub eqC">▄</text>
     <text x="256" y="56" class="accent eqB">█</text>
     <text x="256" y="70" class="accent">█</text>
     <text x="256" y="84" class="accent">█</text>
 
-    <!-- Col 8 -->
     <text x="274" y="28" class="prompt pkA">▪</text>
-    <text x="274" y="42" class="sub pkA">▄</text>
-    <text x="274" y="56" class="accent eqA">█</text>
-    <text x="274" y="70" class="accent eqD">█</text>
-    <text x="274" y="84" class="accent">█</text>
+    <text x="274" y="42" class="amber pkA">▄</text>
+    <text x="274" y="56" class="crimson eqA">█</text>
+    <text x="274" y="70" class="crimson eqD">█</text>
+    <text x="274" y="84" class="crimson">█</text>
 
-    <!-- Col 9 -->
-    <text x="292" y="28" class="prompt pkD">▪</text>
+    <text x="292" y="28" class="crimson pkD">▪</text>
     <text x="292" y="42" class="sub eqD">▄</text>
     <text x="292" y="56" class="accent eqD">█</text>
     <text x="292" y="70" class="accent">█</text>
     <text x="292" y="84" class="accent">█</text>
 
-    <!-- Col 10 -->
     <text x="310" y="28" class="prompt pkF">▪</text>
     <text x="310" y="42" class="sub pkF">▄</text>
     <text x="310" y="56" class="accent eqF">█</text>
     <text x="310" y="70" class="accent eqB">█</text>
     <text x="310" y="84" class="accent">█</text>
 
-    <!-- Col 11 -->
-    <text x="328" y="28" class="prompt pkB">▪</text>
-    <text x="328" y="42" class="sub eqB">▄</text>
-    <text x="328" y="56" class="accent eqB">█</text>
-    <text x="328" y="70" class="accent">█</text>
-    <text x="328" y="84" class="accent">█</text>
+    <text x="328" y="28" class="crimson pkB">▪</text>
+    <text x="328" y="42" class="amber eqB">▄</text>
+    <text x="328" y="56" class="crimson eqB">█</text>
+    <text x="328" y="70" class="crimson">█</text>
+    <text x="328" y="84" class="crimson">█</text>
 
-    <!-- Col 12 -->
     <text x="346" y="28" class="prompt pkE">▪</text>
     <text x="346" y="42" class="sub pkE">▄</text>
     <text x="346" y="56" class="accent eqE">█</text>
     <text x="346" y="70" class="accent eqA">█</text>
     <text x="346" y="84" class="accent">█</text>
 
-    <!-- Col 13 -->
-    <text x="364" y="28" class="prompt pkC">▪</text>
+    <text x="364" y="28" class="crimson pkC">▪</text>
     <text x="364" y="42" class="sub eqC">▄</text>
     <text x="364" y="56" class="accent eqC">█</text>
     <text x="364" y="70" class="accent">█</text>
     <text x="364" y="84" class="accent">█</text>
   </g>
 
-  <text x="256" y="102" text-anchor="middle" class="cup muted">~ ~ ♪ equalizer · lofi ~ ~</text>
+  <text x="256" y="102" text-anchor="middle" class="cup muted">~ ~ ♪ hinokami · lofi ~ ~</text>
 
   <!-- Vertical separator -->
   <line x1="398" y1="18" x2="398" y2="98" stroke="#21262d" stroke-width="1" stroke-dasharray="2 4"/>
 
-  <!-- Right: Now Playing / Mood Terminal -->
+  <!-- Right: Butterfly Mansion Recovery Terminal -->
   <text x="422" y="33" class="mono">
     <tspan class="prompt">♪</tspan>
-    <tspan class="cmd"> ~/off-the-clock</tspan>
+    <tspan class="cmd"> ~/butterfly-mansion</tspan>
   </text>
 
   <text x="422" y="55" class="mono">
-    <tspan class="accent playPulse">▶</tspan>
-    <tspan class="sub"> lofi-beats.sh</tspan>
-    <tspan class="muted"> --focus-mode</tspan>
+    <tspan class="crimson playPulse">▶</tspan>
+    <tspan class="sub"> demon-slayer-lofi.sh</tspan>
+    <tspan class="muted"> --recovery</tspan>
   </text>
 
   <text x="422" y="77" class="mono vibe1">
     <tspan class="muted">[vibe]</tspan>
-    <tspan class="cmd"> late-night commits &amp; chai</tspan>
+    <tspan class="cmd"> late-night commits &amp; green tea</tspan>
   </text>
   <text x="422" y="77" class="mono vibe2">
     <tspan class="muted">[mode]</tspan>
-    <tspan class="cmd"> caffeine++ · bugs--</tspan>
+    <tspan class="cmd"> total-concentration · bugs--</tspan>
   </text>
   <text x="422" y="77" class="mono vibe3">
     <tspan class="muted">[note]</tspan>
-    <tspan class="cmd"> clean code &gt; clever code</tspan>
+    <tspan class="cmd"> clean code &gt; brute force</tspan>
   </text>
 
-  <text x="422" y="99" xml:space="preserve" class="mono"><tspan class="dim">[</tspan><tspan class="prompt">▓▓▓▓▓▓</tspan><tspan class="accent blink">▸</tspan><tspan class="dim">░░░░]</tspan><tspan class="muted"> 01:42 / 03:28</tspan></text>
+  <text x="422" y="99" xml:space="preserve" class="mono"><tspan class="dim">[</tspan><tspan class="prompt">▓▓▓▓▓▓</tspan><tspan class="crimson blink">▸</tspan><tspan class="dim">░░░░]</tspan><tspan class="muted"> 01:42 / 03:28</tspan></text>
 </svg>

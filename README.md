@@ -2,21 +2,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,100:58A6FF&section=header&text=Jestin%20Shaji&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20Student%20%7C%20Software%20Developer&descAlignY=60&descSize=20" width="100%" alt="Jestin Shaji banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,55:b62324,100:1f6feb&section=header&text=Jestin%20Shaji&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20Student%20%7C%20Code%20Breathing%20Developer&descAlignY=60&descSize=20" width="100%" alt="Jestin Shaji Demon Slayer banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B%2C+I'm+Jestin+Shaji;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Full+Stack+Software+Developer;Building+Clean+%26+Scalable+Applications;Open+to+Internships+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=1000&color=FF7B72&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B%2C+I'm+Jestin+Shaji;Water+Breathing+%E2%80%A2+Java+%26+Spring+Boot;Hinokami+Kagura+%E2%80%A2+Microservices+%26+APIs;Slaying+Bugs+%26+Building+Scalable+Systems;Open+to+Internships+%26+Missions+%F0%9F%9A%80" alt="Typing animation" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=jestin-16&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=jestin-16&style=for-the-badge&color=ff7b72&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/jestin-16?style=for-the-badge&logo=github&color=58A6FF" alt="GitHub followers" />
 <img src="https://img.shields.io/badge/Open%20to-Internships-3fb950?style=for-the-badge" alt="Open to internships" />
 
 <br/><br/>
 
-[About](#about) • [Focus](#focus) • [Projects](#projects) • [Tech Stack](#tech-stack) • [Analytics](#analytics) • [Off the Clock](#off-the-clock) • [Connect](#connect)
+[Corps Dossier](#about) • [Breathing Forms](#focus) • [Missions](#projects) • [Nichirin Arsenal](#tech-stack) • [Battle Log](#analytics) • [Butterfly Mansion](#off-the-clock) • [Kasugai Crow](#connect)
 
 </div>
 
@@ -25,60 +25,60 @@
 </div> -->
 
 <div align="center">
-  <img src="assets/ascii-knight.svg" width="84%" alt="Animated ASCII knight patrolling in a terminal card" />
+  <img src="assets/ascii-slayer.svg" width="84%" alt="Animated ASCII Demon Slayer wielding a Nichirin blade in a terminal card" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+  <img src="assets/ascii-divider.svg" width="100%" alt="Demon Slayer Corps ASCII section divider" />
 </div>
 
 <!-- ═══════════════════════════ ABOUT ME ═══════════════════════════ -->
 
 <a name="about"></a>
 
-## 👨‍💻 About Me
+## ⚔️ Corps Dossier — About Me
 
 <table width="100%">
 <tr>
 <td width="58%" valign="middle">
 
-Hi! I'm **Jestin Shaji**, a software developer from Kerala, India, currently pursuing my **MCA**.
+Hi! I'm **Jestin Shaji**, a software developer from Kerala, India, currently pursuing my **MCA** and sharpening my blade in backend & full-stack engineering.
 
-I enjoy building practical, scalable, and user-focused applications. My core interests include backend engineering, full-stack development, API design, and distributed systems — with a focus on writing clean code and turning ideas into real-world software.
+Like mastering Total Concentration Breathing, I focus on writing clean, disciplined code and forging practical, scalable, and user-focused applications — turning real-world ideas into resilient software.
 
-- 🔭 Focused on **backend & full-stack development**
-- ☕ Working with **Java** and the **Spring ecosystem**
-- 🔗 Exploring **REST APIs** and **microservices**
-- 🌐 Building **modern web applications**
-- 🐳 Learning **containerization & cloud deployment**
-- 🚀 Open to **internships, collaborations & open-source**
+- 🌊 **Water Breathing** — Focused on **backend & full-stack development**
+- ☕ **Nichirin Craft** — Working with **Java** and the **Spring ecosystem**
+- 🔗 **Form Flow** — Exploring **REST APIs** and **microservices**
+- 🌐 **Mist Form** — Building **modern web applications**
+- 🔥 **Hinokami Kagura** — Learning **containerization & cloud deployment**
+- 🐦 **Kasugai Crow** — Open to **internships, collaborations & open-source**
 
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="assets/ascii-terminal.svg" width="100%" alt="Minimal ASCII terminal card" />
+<img src="assets/ascii-terminal.svg" width="100%" alt="Demon Slayer Corps ASCII terminal dossier" />
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Animated ASCII wave divider" />
+  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Water Breathing animated ASCII wave divider" />
 </div>
 
 <!-- ═══════════════════════════ CURRENT FOCUS ═══════════════════════════ -->
 
 <a name="focus"></a>
 
-## ⚡ Current Focus
+## 🌊 Breathing Forms — Current Focus
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Learning
+### 📜 Total Concentration (Learning)
 
 - Spring Boot and advanced Java
 - Microservices architecture
@@ -89,7 +89,7 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 </td>
 <td width="50%" valign="top">
 
-### 🛠️ Working On
+### 🗡️ Active Missions (Working On)
 
 - 🏥 Healthcare web platform
 - 🎯 Event management system
@@ -102,7 +102,7 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 </table>
 
 <div align="center">
-  <img src="assets/ascii-focus-pipeline.svg" width="94%" alt="Animated ASCII backend architecture and data-flow pipeline" />
+  <img src="assets/ascii-focus-pipeline.svg" width="94%" alt="Animated ASCII Breathing Styles backend architecture and data-flow pipeline" />
 </div>
 
 ---
@@ -111,7 +111,7 @@ I enjoy building practical, scalable, and user-focused applications. My core int
 
 <a name="projects"></a>
 
-## 🚀 Featured Projects
+## 🔥 Completed & Active Missions — Featured Projects
 
 <table width="100%">
 <tr>
@@ -155,7 +155,7 @@ A barcode-based attendance management system that aims to reduce manual work and
 </table>
 
 <div align="center">
-  <img src="assets/ascii-projects-board.svg" width="94%" alt="Animated ASCII git graph and project build matrix" />
+  <img src="assets/ascii-projects-board.svg" width="94%" alt="Animated ASCII Demon Slayer missions git graph and build matrix" />
 </div>
 
 ---
@@ -164,7 +164,7 @@ A barcode-based attendance management system that aims to reduce manual work and
 
 <a name="tech-stack"></a>
 
-## 🛠️ Tech Stack & Interests
+## 🗡️ Nichirin Arsenal — Tech Stack & Interests
 
 <table width="100%">
 <tr>
@@ -209,27 +209,27 @@ A barcode-based attendance management system that aims to reduce manual work and
 </td>
 <td width="50%" align="center" valign="top">
 
-### 🎯 Areas of Interest
+### 🎯 Breathing Disciplines
 
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Spring%20Boot-3fb950?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/REST%20APIs-58A6FF?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
 <br/>
-<img src="https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge&logo=icloud&logoColor=white" alt="Microservices" />
-<img src="https://img.shields.io/badge/Full%20Stack-0D9488?style=for-the-badge&logo=webcomponents.org&logoColor=white" alt="Full Stack Development" />
+<img src="https://img.shields.io/badge/Microservices-ff7b72?style=for-the-badge&logo=icloud&logoColor=white" alt="Microservices" />
+<img src="https://img.shields.io/badge/Full%20Stack-d2a8ff?style=for-the-badge&logo=webcomponents.org&logoColor=0d1117" alt="Full Stack Development" />
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+  <img src="assets/ascii-divider.svg" width="100%" alt="Demon Slayer Corps ASCII section divider" />
 </div>
 
 <!-- ═══════════════════════════ GITHUB ANALYTICS ═══════════════════════════ -->
 
 <a name="analytics"></a>
 
-## 📊 GitHub Analytics
+## 📜 Hashira Battle Log — GitHub Analytics
 
 <div align="center">
 
@@ -277,13 +277,13 @@ A barcode-based attendance management system that aims to reduce manual work and
 
 <br/>
 
-### 🏆 GitHub Trophies
+### 🏆 Corps Commendations — GitHub Trophies
 
 <img src="https://github-profile-trophy-alpha.vercel.app/?username=jestin-16&theme=tokyonight&no-frame=true&column=6&margin-w=10" width="100%" alt="GitHub trophies" />
 
 <br/><br/>
 
-### 🐍 Contribution Activity
+### 🐉 Water Dragon Trail — Contribution Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jestin-16/jestin-16/output/github-contribution-grid-snake-dark.svg" />
@@ -294,14 +294,14 @@ A barcode-based attendance management system that aims to reduce manual work and
 </div>
 
 <div align="center">
-  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Animated ASCII wave divider" />
+  <img src="assets/ascii-wave-divider.svg" width="100%" alt="Water Breathing animated ASCII wave divider" />
 </div>
 
 <!-- ═══════════════════════════ OFF THE CLOCK ═══════════════════════════ -->
 
 <a name="off-the-clock"></a>
 
-## 🎵 Off the Clock
+## 🍵 Butterfly Mansion — Off the Clock
 
 <div align="center">
 
@@ -324,23 +324,23 @@ A barcode-based attendance management system that aims to reduce manual work and
 
 <br/>
 
-<img src="assets/ascii-equalizer.svg" width="84%" alt="Animated ASCII coffee mug and lo-fi audio equalizer" />
+<img src="assets/ascii-equalizer.svg" width="84%" alt="Butterfly Mansion animated ASCII tea cup and lo-fi audio equalizer" />
 
 </div>
 
 <div align="center">
-  <img src="assets/ascii-divider.svg" width="100%" alt="ASCII section divider" />
+  <img src="assets/ascii-divider.svg" width="100%" alt="Demon Slayer Corps ASCII section divider" />
 </div>
 
 <!-- ═══════════════════════════ CONNECT & FOOTER ═══════════════════════════ -->
 
 <a name="connect"></a>
 
-## 🌐 Connect With Me
+## 🐦 Kasugai Crow — Connect With Me
 
 <div align="center">
 
-### 🚀 Let's Build Something Amazing Together
+### 🔥 Set Your Heart Ablaze — Let's Build Something Amazing Together
 
 Open to internships, interesting projects, open-source contributions, and opportunities to learn and grow.
 
@@ -358,13 +358,13 @@ Open to internships, interesting projects, open-source contributions, and opport
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Open%20Source-Love-red?style=for-the-badge" alt="Open source enthusiast" />
-<img src="https://img.shields.io/badge/Focus-Full%20Stack-blue?style=for-the-badge" alt="Full-stack focus" />
-<img src="https://img.shields.io/badge/Code-Clean-success?style=for-the-badge" alt="Clean code" />
+<img src="https://img.shields.io/badge/Breathing-Water%20%26%20Hinokami-ff7b72?style=for-the-badge" alt="Breathing style" />
+<img src="https://img.shields.io/badge/Focus-Full%20Stack-58A6FF?style=for-the-badge" alt="Full-stack focus" />
+<img src="https://img.shields.io/badge/Code-Total%20Concentration-3fb950?style=for-the-badge" alt="Total Concentration code" />
 
 <br/><br/>
 
-<img src="assets/ascii-footer.svg" width="82%" alt="Minimal ASCII footer terminal prompt" />
+<img src="assets/ascii-footer.svg" width="82%" alt="Demon Slayer Corps ASCII footer terminal prompt" />
 
 <br/><br/>
 
