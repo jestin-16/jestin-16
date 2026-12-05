@@ -78,6 +78,11 @@ A barcode-based attendance system designed to reduce manual work and improve tra
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jestin-16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="42%" alt="Most used programming languages" />
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jestin-16&theme=tokyonight" width="90%" alt="GitHub profile summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jestin-16&theme=tokyonight" width="48%" alt="Repositories by programming language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jestin-16&theme=tokyonight" width="48%" alt="Most used language by commits" />
+
 <img src="https://github-profile-trophy-alpha.vercel.app/?username=jestin-16&theme=tokyonight&no-frame=true&column=6&margin-w=10" width="100%" alt="GitHub trophies" />
 
 ### Contribution Graph
@@ -112,6 +117,8 @@ Open to internships, interesting projects, and opportunities to learn and grow.
 [![GitHub](https://img.shields.io/badge/GitHub-jestin--16-181717?style=for-the-badge&logo=github)](https://github.com/jestin-16)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jestin_Shaji-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/JestinShaji)
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/i.jestin_)
+
+<img src="assets/ascii-footer.svg" width="88%" alt="Animated ASCII terminal sign-off" />
 
 <img src="https://raw.githubusercontent.com/karamazovjk/karamazovjk/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
 

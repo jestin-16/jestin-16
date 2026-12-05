@@ -89,10 +89,21 @@ for i, h in enumerate(levels):
     bars.append(f'<rect x="{x}" y="{204-h}" width="12" height="{h}" rx="3" class="bar" fill="{["#58a6ff","#3fb950","#d2a8ff"][i%3]}" style="animation-delay:{delay}s"/>')
 equalizer += ''.join(bars)
 
+footer = '''
+<text x="42" y="73" class="code blue">$ echo "thanks for stopping by"</text>
+<text x="42" y="103" class="code white">Thanks for visiting my profile.</text>
+<text x="42" y="133" class="small dim">Feel free to explore a project or say hello.</text>
+<text x="42" y="171" class="code green">jestin@dev:~$</text><text x="180" y="171" class="code green blink">▌</text>
+<text x="675" y="102" class="code purple">{ &lt;/&gt; }</text>
+<text x="645" y="132" class="small dim">keep building</text>
+<circle cx="775" cy="78" r="3" class="blue pulse"/><circle cx="824" cy="154" r="3" class="green pulse" style="animation-delay:.7s"/>
+<circle cx="738" cy="174" r="2" class="purple pulse" style="animation-delay:1.2s"/>'''
+
 for name, title, width, height, body in [
     ("ascii-hero.svg", "jestin@dev: ~/profile", 900, 290, hero),
     ("ascii-focus-pipeline.svg", "request-flow --watch", 900, 235, pipeline),
     ("ascii-projects-board.svg", "projects --status", 900, 285, projects),
     ("ascii-equalizer.svg", "lofi --playing", 900, 245, equalizer),
+    ("ascii-footer.svg", "session --close", 900, 205, footer),
 ]:
     (OUT / name).write_text(panel(title, width, height, body), encoding="utf-8")
