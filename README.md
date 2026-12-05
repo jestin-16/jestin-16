@@ -10,7 +10,7 @@
 
 [About](#about) · [Projects](#projects) · [Tech Stack](#tech-stack) · [GitHub Activity](#github-activity) · [Contact](#contact)
 
-<img src="assets/ascii-hero.svg" width="88%" alt="Animated ASCII developer terminal showing profile and current focus" />
+<img src="assets/ascii-coder.gif" width="88%" alt="Frame-by-frame ASCII animation of a developer at a terminal" />
 
 </div>
 
@@ -31,7 +31,7 @@ Hi, I’m **Jestin Shaji**, an MCA student and developer from Kerala, India. I e
 | Docker and cloud deployment | Student attendance automation |
 
 <div align="center">
-<img src="assets/ascii-focus-pipeline.svg" width="90%" alt="Animated ASCII request flowing from a web app through an API to a database" />
+<img src="assets/ascii-pipeline.gif" width="90%" alt="Frame-by-frame ASCII animation of a request moving through an application" />
 </div>
 
 ## Projects
@@ -52,7 +52,7 @@ A barcode-based attendance system designed to reduce manual work and improve tra
 **Focus:** React · barcode scanning · attendance tracking
 
 <div align="center">
-<img src="assets/ascii-projects-board.svg" width="88%" alt="Animated ASCII project board with status lights and a moving build indicator" />
+<img src="assets/ascii-projects.gif" width="88%" alt="Frame-by-frame ASCII project board with an animated build bar" />
 </div>
 
 ## Tech Stack
@@ -104,7 +104,7 @@ A barcode-based attendance system designed to reduce manual work and improve tra
 </a>
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="48%" alt="Random developer quote" />
 
-<img src="assets/ascii-equalizer.svg" width="82%" alt="Animated ASCII music equalizer" />
+<img src="assets/ascii-lofi.gif" width="82%" alt="Frame-by-frame ASCII music equalizer" />
 
 </div>
 
@@ -118,7 +118,7 @@ Open to internships, interesting projects, and opportunities to learn and grow.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jestin_Shaji-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/JestinShaji)
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/i.jestin_)
 
-<img src="assets/ascii-footer.svg" width="88%" alt="Animated ASCII terminal sign-off" />
+<img src="assets/ascii-signoff.gif" width="88%" alt="Frame-by-frame ASCII terminal sign-off" />
 
 <img src="https://raw.githubusercontent.com/karamazovjk/karamazovjk/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
 
