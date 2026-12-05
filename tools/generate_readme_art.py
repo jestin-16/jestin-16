@@ -20,6 +20,24 @@ ART = {
         ("                         │", "#484f58"),
         ("                         └──▶ response", "#d2a8ff"),
     ]),
+    "ascii-terminal.svg": ("jestin@dev: ~/about", [
+        ("$ cat profile.txt", "#58a6ff"),
+        ("MCA student · Kerala, India", "#e6edf3"),
+        ("Backend + full-stack developer", "#3fb950"),
+        ("Java · Spring · REST APIs", "#d2a8ff"),
+        ("$ status --open-to internships", "#58a6ff"),
+    ]),
+    "ascii-divider.svg": ("─────────────────────── ✦ ───────────────────────", [
+        ("build · learn · share", "#8b949e"),
+    ]),
+    "ascii-wave-divider.svg": ("signal --visualize", [
+        ("~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~", "#58a6ff"),
+        ("  ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~", "#3fb950"),
+    ]),
+    "ascii-equalizer.svg": ("lofi --playing", [
+        ("♪  ▂ ▅ ▃ ▇ ▄ ▆ ▂ ▅ ▇ ▃ ▄ ▆ ▂ ▅ ▃ ▇  ♪", "#d2a8ff"),
+        ("    audio / focus / repeat", "#8b949e"),
+    ]),
     "ascii-projects-board.svg": ("projects --status", [
         ("┌─ event management ────────┐  ● active", "#58a6ff"),
         ("├─ lab management database ┤  ● designed", "#3fb950"),
