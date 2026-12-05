@@ -1,209 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 198" width="860" height="198" role="img" aria-label="Animated ASCII Demon Slayer Breathing Styles architecture pipeline">
-  <style>
-    .mono {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 13px;
-    }
-    .lbl {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 10.5px;
-      fill: #8b949e;
-    }
-    .title {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 11.5px;
-      fill: #8b949e;
-    }
-    .prompt { fill: #3fb950; font-weight: 600; }
-    .cmd { fill: #e6edf3; font-weight: 600; }
-    .accent { fill: #58a6ff; font-weight: 600; }
-    .sub { fill: #79c0ff; }
-    .crimson { fill: #ff7b72; font-weight: 600; }
-    .purple { fill: #d2a8ff; font-weight: 600; }
-    .muted { fill: #8b949e; }
-    .dim { fill: #484f58; }
-
-    /* Sequential breathing pulse across nodes */
-    .n1 { fill: #484f58; animation: nodeWater 4.0s ease-in-out infinite 0.0s; }
-    .n2 { fill: #484f58; animation: nodeGreen 4.0s ease-in-out infinite 1.0s; }
-    .n3 { fill: #484f58; animation: nodeFlame 4.0s ease-in-out infinite 2.0s; }
-    .n4 { fill: #484f58; animation: nodeWisteria 4.0s ease-in-out infinite 3.0s; }
-    @keyframes nodeWater    { 0%, 100% { fill: #484f58; } 18%, 32% { fill: #58a6ff; } }
-    @keyframes nodeGreen    { 0%, 100% { fill: #484f58; } 18%, 32% { fill: #3fb950; } }
-    @keyframes nodeFlame    { 0%, 100% { fill: #484f58; } 18%, 32% { fill: #ff7b72; } }
-    @keyframes nodeWisteria { 0%, 100% { fill: #484f58; } 18%, 32% { fill: #d2a8ff; } }
-
-    .dot1 { fill: #58a6ff; animation: led 4.0s ease-in-out infinite 0.0s; }
-    .dot2 { fill: #3fb950; animation: led 4.0s ease-in-out infinite 1.0s; }
-    .dot3 { fill: #ff7b72; animation: led 4.0s ease-in-out infinite 2.0s; }
-    .dot4 { fill: #d2a8ff; animation: led 4.0s ease-in-out infinite 3.0s; }
-    @keyframes led {
-      0%, 100% { opacity: 0.35; }
-      20%, 35% { opacity: 1; }
-    }
-
-    /* Animated traveling breathing energy packets */
-    .p1a, .p1b, .p1c, .p1d,
-    .p2a, .p2b, .p2c, .p2d,
-    .p3a, .p3b, .p3c, .p3d { fill: #6e7681; }
-    .p1a { animation: pktWater 4.0s linear infinite 0.15s; }
-    .p1b { animation: pktWater 4.0s linear infinite 0.35s; }
-    .p1c { animation: pktWater 4.0s linear infinite 0.55s; }
-    .p1d { animation: pktWater 4.0s linear infinite 0.75s; }
-
-    .p2a { animation: pktFlame 4.0s linear infinite 1.15s; }
-    .p2b { animation: pktFlame 4.0s linear infinite 1.35s; }
-    .p2c { animation: pktFlame 4.0s linear infinite 1.55s; }
-    .p2d { animation: pktFlame 4.0s linear infinite 1.75s; }
-
-    .p3a { animation: pktWisteria 4.0s linear infinite 2.15s; }
-    .p3b { animation: pktWisteria 4.0s linear infinite 2.35s; }
-    .p3c { animation: pktWisteria 4.0s linear infinite 2.55s; }
-    .p3d { animation: pktWisteria 4.0s linear infinite 2.75s; }
-
-    @keyframes pktWater {
-      0%, 12% { opacity: 1; fill: #58a6ff; }
-      20%, 100% { opacity: 0.22; fill: #484f58; }
-    }
-    @keyframes pktFlame {
-      0%, 12% { opacity: 1; fill: #ff7b72; }
-      20%, 100% { opacity: 0.22; fill: #484f58; }
-    }
-    @keyframes pktWisteria {
-      0%, 12% { opacity: 1; fill: #d2a8ff; }
-      20%, 100% { opacity: 0.22; fill: #484f58; }
-    }
-
-    /* Braille spinner (10 frames) */
-    .b0 { opacity: 1; animation: bf0 1.0s steps(1, end) infinite; }
-    .b1 { opacity: 0; animation: bf1 1.0s steps(1, end) infinite; }
-    .b2 { opacity: 0; animation: bf2 1.0s steps(1, end) infinite; }
-    .b3 { opacity: 0; animation: bf3 1.0s steps(1, end) infinite; }
-    .b4 { opacity: 0; animation: bf4 1.0s steps(1, end) infinite; }
-    .b5 { opacity: 0; animation: bf5 1.0s steps(1, end) infinite; }
-    .b6 { opacity: 0; animation: bf6 1.0s steps(1, end) infinite; }
-    .b7 { opacity: 0; animation: bf7 1.0s steps(1, end) infinite; }
-    .b8 { opacity: 0; animation: bf8 1.0s steps(1, end) infinite; }
-    .b9 { opacity: 0; animation: bf9 1.0s steps(1, end) infinite; }
-    @keyframes bf0 { 0%,9%{opacity:1} 10%,100%{opacity:0} }
-    @keyframes bf1 { 0%,9%{opacity:0} 10%,19%{opacity:1} 20%,100%{opacity:0} }
-    @keyframes bf2 { 0%,19%{opacity:0} 20%,29%{opacity:1} 30%,100%{opacity:0} }
-    @keyframes bf3 { 0%,29%{opacity:0} 30%,39%{opacity:1} 40%,100%{opacity:0} }
-    @keyframes bf4 { 0%,39%{opacity:0} 40%,49%{opacity:1} 50%,100%{opacity:0} }
-    @keyframes bf5 { 0%,49%{opacity:0} 50%,59%{opacity:1} 60%,100%{opacity:0} }
-    @keyframes bf6 { 0%,59%{opacity:0} 60%,69%{opacity:1} 70%,100%{opacity:0} }
-    @keyframes bf7 { 0%,69%{opacity:0} 70%,79%{opacity:1} 80%,100%{opacity:0} }
-    @keyframes bf8 { 0%,79%{opacity:0} 80%,89%{opacity:1} 90%,100%{opacity:0} }
-    @keyframes bf9 { 0%,89%{opacity:0} 90%,100%{opacity:1} }
-
-    .log1 { opacity: 1; animation: rotLog 9s ease-in-out infinite 0s; }
-    .log2 { opacity: 0; animation: rotLog 9s ease-in-out infinite -6s; }
-    .log3 { opacity: 0; animation: rotLog 9s ease-in-out infinite -3s; }
-    @keyframes rotLog {
-      0%, 28% { opacity: 1; }
-      33%, 95% { opacity: 0; }
-      100% { opacity: 1; }
-    }
-
-    .blink { animation: blink 1.1s steps(1, end) infinite; }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-  </style>
-
-  <!-- Terminal Window -->
-  <rect x="1" y="1" width="858" height="196" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <path d="M1 13 Q1 1 13 1 H847 Q859 1 859 13 V33 H1 Z" fill="#161b22"/>
-  <line x1="1" y1="33" x2="859" y2="33" stroke="#30363d" stroke-width="1"/>
-
-  <circle cx="20" cy="17" r="5" fill="#ff5f56" opacity="0.85"/>
-  <circle cx="36" cy="17" r="5" fill="#ffbd2e" opacity="0.85"/>
-  <circle cx="52" cy="17" r="5" fill="#27c93f" opacity="0.85"/>
-  <text x="430" y="21" text-anchor="middle" class="title">jestin@corps: ~/breathing/architecture --watch</text>
-
-  <!-- Node 1: React UI (Mist) -->
-  <g transform="translate(24, 0)">
-    <text x="0" y="60" xml:space="preserve" class="mono n1">┌────────────────┐</text>
-    <text x="0" y="80" xml:space="preserve" class="mono"><tspan class="n1">│</tspan><tspan class="cmd"> React UI     </tspan><tspan class="dot1">●</tspan><tspan class="n1"> │</tspan></text>
-    <text x="0" y="100" xml:space="preserve" class="mono"><tspan class="n1">│</tspan><tspan class="muted"> :3000 · mist   </tspan><tspan class="n1">│</tspan></text>
-    <text x="0" y="120" xml:space="preserve" class="mono n1">└────────────────┘</text>
-  </g>
-
-  <!-- Link 1 -->
-  <text x="206" y="75" text-anchor="middle" class="lbl">REST / JSON</text>
-  <text x="206" y="95" text-anchor="middle" xml:space="preserve" class="mono"><tspan class="p1a">·</tspan><tspan class="dim">─</tspan><tspan class="p1b">•</tspan><tspan class="dim">─</tspan><tspan class="p1c">●</tspan><tspan class="dim">─</tspan><tspan class="p1d">▸</tspan></text>
-
-  <!-- Node 2: Spring API (Water) -->
-  <g transform="translate(248, 0)">
-    <text x="0" y="60" xml:space="preserve" class="mono n2">┌────────────────┐</text>
-    <text x="0" y="80" xml:space="preserve" class="mono"><tspan class="n2">│</tspan><tspan class="prompt"> Spring API   </tspan><tspan class="dot2">●</tspan><tspan class="n2"> │</tspan></text>
-    <text x="0" y="100" xml:space="preserve" class="mono"><tspan class="n2">│</tspan><tspan class="muted"> :8080 · water  </tspan><tspan class="n2">│</tspan></text>
-    <text x="0" y="120" xml:space="preserve" class="mono n2">└────────────────┘</text>
-  </g>
-
-  <!-- Link 2 -->
-  <text x="430" y="75" text-anchor="middle" class="lbl">Services</text>
-  <text x="430" y="95" text-anchor="middle" xml:space="preserve" class="mono"><tspan class="p2a">·</tspan><tspan class="dim">─</tspan><tspan class="p2b">•</tspan><tspan class="dim">─</tspan><tspan class="p2c">●</tspan><tspan class="dim">─</tspan><tspan class="p2d">▸</tspan></text>
-
-  <!-- Node 3: Docker Core (Flame) -->
-  <g transform="translate(472, 0)">
-    <text x="0" y="60" xml:space="preserve" class="mono n3">┌────────────────┐</text>
-    <text x="0" y="80" xml:space="preserve" class="mono"><tspan class="n3">│</tspan><tspan class="crimson"> Docker Core  </tspan><tspan class="dot3">●</tspan><tspan class="n3"> │</tspan></text>
-    <text x="0" y="100" xml:space="preserve" class="mono"><tspan class="n3">│</tspan><tspan class="muted"> :9090 · flame  </tspan><tspan class="n3">│</tspan></text>
-    <text x="0" y="120" xml:space="preserve" class="mono n3">└────────────────┘</text>
-  </g>
-
-  <!-- Link 3 -->
-  <text x="654" y="75" text-anchor="middle" class="lbl">JDBC / JPA</text>
-  <text x="654" y="95" text-anchor="middle" xml:space="preserve" class="mono"><tspan class="p3a">·</tspan><tspan class="dim">─</tspan><tspan class="p3b">•</tspan><tspan class="dim">─</tspan><tspan class="p3c">●</tspan><tspan class="dim">─</tspan><tspan class="p3d">▸</tspan></text>
-
-  <!-- Node 4: PostgreSQL (Stone) -->
-  <g transform="translate(696, 0)">
-    <text x="0" y="60" xml:space="preserve" class="mono n4">┌────────────────┐</text>
-    <text x="0" y="80" xml:space="preserve" class="mono"><tspan class="n4">│</tspan><tspan class="purple"> PostgreSQL   </tspan><tspan class="dot4">●</tspan><tspan class="n4"> │</tspan></text>
-    <text x="0" y="100" xml:space="preserve" class="mono"><tspan class="n4">│</tspan><tspan class="muted"> :5432 · stone  </tspan><tspan class="n4">│</tspan></text>
-    <text x="0" y="120" xml:space="preserve" class="mono n4">└────────────────┘</text>
-  </g>
-
-  <!-- Divider & Live Telemetry -->
-  <line x1="24" y1="138" x2="836" y2="138" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
-
-  <text x="24" y="160" class="mono">
-    <tspan class="prompt">$</tspan>
-    <tspan class="cmd"> ./kasugai --observe</tspan>
-  </text>
-
-  <text x="200" y="160" class="mono log1">
-    <tspan class="prompt">[201]</tspan>
-    <tspan class="muted"> POST /api/v1/missions · spring-boot · </tspan>
-    <tspan class="sub">14ms</tspan>
-  </text>
-  <text x="200" y="160" class="mono log2">
-    <tspan class="prompt">[OK ]</tspan>
-    <tspan class="muted"> docker compose up -d · 4/4 slayers ready · </tspan>
-    <tspan class="sub">cpu 6.4%</tspan>
-  </text>
-  <text x="200" y="160" class="mono log3">
-    <tspan class="crimson">[UP ]</tspan>
-    <tspan class="muted"> actuator/metrics · stamina 100% · </tspan>
-    <tspan class="sub">p99 18ms</tspan>
-  </text>
-
-  <!-- Braille Spinner + Status -->
-  <text x="24" y="182" class="mono prompt b0">⠋</text>
-  <text x="24" y="182" class="mono prompt b1">⠙</text>
-  <text x="24" y="182" class="mono prompt b2">⠹</text>
-  <text x="24" y="182" class="mono prompt b3">⠸</text>
-  <text x="24" y="182" class="mono prompt b4">⠼</text>
-  <text x="24" y="182" class="mono prompt b5">⠴</text>
-  <text x="24" y="182" class="mono prompt b6">⠦</text>
-  <text x="24" y="182" class="mono prompt b7">⠧</text>
-  <text x="24" y="182" class="mono prompt b8">⠇</text>
-  <text x="24" y="182" class="mono prompt b9">⠏</text>
-
-  <text x="40" y="182" class="mono">
-    <tspan class="accent">total concentration</tspan>
-    <tspan class="muted"> constant · breathing pipeline steady </tspan>
-    <tspan class="crimson blink">█</tspan>
-  </text>
-
-  <text x="836" y="182" text-anchor="end" class="mono muted">stamina: 100% · utf-8</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 198" role="img">
+<style>
+text{font-family:'JetBrains Mono','SFMono-Regular',Consolas,monospace}
+.panel{fill:#0d1117;stroke:#30363d;stroke-width:1.4}
+.title{fill:#8b949e;font-size:12px}.dot{animation:pulse 1.8s ease-in-out infinite}
+.cursor{animation:blink 1s steps(2,start) infinite}
+.scan{animation:scan 5s linear infinite;opacity:.18}
+@keyframes pulse{50%{opacity:.35}}@keyframes blink{to{visibility:hidden}}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(100px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="panel" x="1" y="1" width="858" height="196" rx="12"/>
+<circle class="dot" cx="22" cy="21" r="5" fill="#ff7b72"/>
+<circle cx="40" cy="21" r="5" fill="#d29922"/>
+<circle cx="58" cy="21" r="5" fill="#3fb950"/>
+<text class="title" x="430.0" y="25" text-anchor="middle">request-flow --watch</text>
+<rect class="scan" x="0" y="45" width="860" height="2" fill="#58a6ff"/>
+<text x="28" y="58" fill="#58a6ff" font-size="15">browser  ──▶  web app  ──▶  REST API</text>
+<text x="28" y="82" fill="#484f58" font-size="15">                         │</text>
+<text x="28" y="106" fill="#3fb950" font-size="15">                         ▼</text>
+<text x="28" y="130" fill="#e6edf3" font-size="15">                 service + database</text>
+<text x="28" y="154" fill="#484f58" font-size="15">                         │</text>
+<text x="28" y="178" fill="#d2a8ff" font-size="15">                         └──▶ response</text>
 </svg>
