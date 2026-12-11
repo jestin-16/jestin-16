@@ -3,7 +3,7 @@
 <h1>Hi, I'm Jestin Shaji 👋</h1>
 <h3>MCA Student · Java &amp; Backend Developer · Kerala, India</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+useful+things+with+code;Java+%2B+Spring+Boot;REST+APIs+%26+Microservices;Learning+by+shipping+projects" alt="Java, backend, APIs, and full-stack development" />
+<p><strong>Building useful things with code</strong> · Java · Spring Boot · REST APIs</p>
 
 [![Profile views](https://komarev.com/ghpvc/?username=jestin-16&style=flat-square&color=1f6feb)](https://github.com/jestin-16)
 [![GitHub followers](https://img.shields.io/github/followers/jestin-16?style=flat-square&logo=github)](https://github.com/jestin-16)

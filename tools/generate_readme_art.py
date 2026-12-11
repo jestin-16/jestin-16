@@ -154,17 +154,14 @@ def city_frame(frame: int) -> Canvas:
     seeded_stars(c, phase)
     draw_planet(c, 76, 5.0, 8.2, 4.7, phase, colorful=True)
 
-    # Fine rain and reflections give the skyline a believable atmospheric depth.
-    rain_phase = (frame * 1.7) % 23
-    for i in range(42):
-        rx = (i * 29 + int(rain_phase * (1.2 + i % 3 * .12))) % COLS
-        ry = (i * 7 + int(rain_phase * 1.55)) % 18
+    # Fast, slanted rain makes the weather readable even at a glance.
+    for i in range(68):
+        speed = 1.0 + (i % 4) * .22
+        rx = (i * 29 + int(frame * speed * .42)) % COLS
+        ry = (i * 7 + int(frame * speed)) % 18
         c.put(rx, ry, "/" if i % 4 else ".", "indigo" if i % 5 else "blue", 1)
-    for i in range(9):
-        bx = int((i * 13 - frame * .35) % (COLS - 8))
-        if 18 <= bx < COLS:
-            c.put(bx, 18, "-", "gold" if i % 3 == 0 else "cyan", 5)
-            c.put(bx + 1, 18, ">", "white", 6)
+        if i % 3 == 0 and ry > 0:
+            c.put((rx - 1) % COLS, ry - 1, ".", "indigo", 1)
 
     # A deterministic, layered skyline; windows pulse as a slow light sweep.
     buildings = [(0,5),(7,6),(15,4),(21,6),(31,5),(39,6),(49,5),(56,6),
@@ -191,6 +188,18 @@ def city_frame(frame: int) -> Canvas:
         if right - left > 5:
             for wy in range(top + 1, 18):
                 c.put(left + 1, wy, ".", "indigo", 1)
+
+    # Foreground cars cross the wet street at different speeds and intervals.
+    for lane, (offset, speed) in enumerate(((0, 1.8), (49, 1.25))):
+        car_x = (frame * speed + offset) % (COLS + 14) - 14
+        car_y = 17 + lane % 2
+        car = "<==[o]====>" if lane == 0 else "<=[@]====>"
+        for i, char in enumerate(car):
+            x = int(car_x) + i
+            color = "gold" if char in "o@" else ("white" if char == ">" else "cyan")
+            c.put(x, car_y, char, color, 7)
+        for light in range(3):
+            c.put(int(car_x) - light - 1, car_y, ".", "pink" if light == 0 else "violet", 6)
 
     c.text(3, 9, "JESTIN SHAJI  /  MCA STUDENT  /  FULL-STACK DEVELOPER", "white", 9)
     c.text(4, 10, "JAVA  *  SPRING BOOT  *  REST API  *  KERALA, INDIA", "cyan", 9)
