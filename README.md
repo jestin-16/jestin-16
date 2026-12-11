@@ -19,38 +19,42 @@
 
 ## A little about me
 
-I’m an MCA student and backend-focused developer from Kerala, India. I enjoy turning ideas into **practical, reliable software** with Java, Spring Boot, REST APIs, and databases.
+> **MCA student · Backend developer · Kerala, India**<br />
+> I build practical software with Java, Spring Boot, REST APIs, and databases.<br />
+> 🎓 End-to-end applications &nbsp; · &nbsp; 🤝 Open to internships and collaboration
 
-> 🎓 Building end-to-end applications &nbsp; · &nbsp; 🤝 Open to internships and collaboration
+## Current mode
 
-## What I’m working on
+```text
+FOCUS
+├── backend      Java · Spring Boot
+├── api design   REST APIs · Microservices
+└── shipping     Docker · Cloud · Clean architecture
+```
 
-- **Backend:** Advanced Java and Spring Boot
-- **APIs & systems:** REST API design and microservices
-- **Building:** Event management and barcode-based attendance apps
-- **Exploring:** Docker, cloud deployment, and clean architecture
+## Selected work
 
-## Projects
+> ### ✦ Event Management System
+> Create events, manage registrations, and organize schedules.<br />
+> **Stack:** `Full-stack` · `Java` · `Database`
 
-### 🗓️ Event Management System
-Create events, manage registrations, and organize schedules.
+<details>
+  <summary><strong>📊 Student Attendance Automation</strong> — barcode-based attendance</summary>
+  <p>Streamline attendance with a barcode-based workflow.</p>
+  <p><code>React</code> · <code>Barcode</code> · <code>Backend</code></p>
+</details>
 
-`Full-stack` · `Java` · `Database`
+<details>
+  <summary><strong>🧪 Lab Management Database</strong> — resources and equipment</summary>
+  <p>Organize laboratory resources and equipment allocation.</p>
+  <p><code>SQL</code> · <code>Database design</code></p>
+</details>
 
-### 📊 Student Attendance Automation
-Streamline attendance with a barcode-based workflow.
-
-`React` · `Barcode` · `Backend`
-
-### 🧪 Lab Management Database
-Organize laboratory resources and equipment allocation.
-
-`SQL` · `Database design`
-
-### 🎨 Magic Paints
-A painting-service site with login and role-specific workflows.
-
-`PHP` · `HTML` · `CSS` · `JavaScript`
+<details>
+  <summary><strong>🎨 Magic Paints</strong> — painting-service website</summary>
+  <p>A painting-service site with login and role-specific workflows.</p>
+  <p><code>PHP</code> · <code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+</details>
 
 <div align="center">
 
