@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:07111f,45:1f6feb,100:3fb950&section=header&text=Jestin%20Shaji&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MCA%20Student%20%7C%20Java%20%26%20Backend%20Developer&descAlignY=58&descSize=20" width="100%" alt="Jestin Shaji — MCA student and Java backend developer" />
+<h1>Hi, I'm Jestin Shaji 👋</h1>
+<h3>MCA Student · Java &amp; Backend Developer · Kerala, India</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+useful+things+with+code;Java+%2B+Spring+Boot;REST+APIs+%26+Microservices;Learning+by+shipping+projects" alt="Java, backend, APIs, and full-stack development" />
 
@@ -16,14 +17,14 @@
 
 </div>
 
-## About
+## A little about me
 
-Hi, I’m **Jestin Shaji**, an MCA student and backend-focused developer from Kerala, India. I turn ideas into reliable web applications with **Java, Spring Boot, REST APIs, databases, and modern frontend tools**.
+I’m a backend-focused developer who enjoys turning ideas into practical, reliable software. My current toolkit centers on **Java, Spring Boot, REST APIs, and databases**.
 
-- 🎓 MCA student
-- 🧩 Building end-to-end systems instead of isolated demos
-- 🚀 Exploring microservices, Docker, cloud, and clean architecture
-- 🤝 Open to internships, collaboration, and open-source work
+| **Currently** | **Exploring** |
+| --- | --- |
+| 🎓 MCA student building end-to-end applications | ☁️ Microservices, Docker, and cloud deployment |
+| 🤝 Open to internships and collaboration | 🧱 Clean architecture and dependable APIs |
 
 ## Current Focus
 

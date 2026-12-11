@@ -196,7 +196,7 @@ def city_frame(frame: int) -> Canvas:
     c.text(4, 10, "JAVA  *  SPRING BOOT  *  REST API  *  KERALA, INDIA", "cyan", 9)
     c.text(4, 12, ">", "gold", 9)
     cursor = "_" if frame % 10 < 6 else " "
-    c.text(5, 12, "BUILDING  RELIABLE  SOFTWARE"[: max(0, 29 - int(frame * .13) % 30)] + cursor, "white", 9)
+    c.text(5, 12, "BUILDING  RELIABLE  SOFTWARE" + cursor, "white", 9)
 
     # Slow atmospheric haze and river-like reflections beneath the skyline.
     for x in range(COLS):
