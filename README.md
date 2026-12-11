@@ -100,13 +100,9 @@ FOCUS
 
 <div align="center">
 
-<a href="https://github.com/kittinan/spotify-github-profile">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31bsl4r6lkn5k6ux5kmlpuxt6lga&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false" width="48%" alt="Jestin's Spotify profile" />
-</a>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="48%" alt="Random developer quote" />
+<p>A little music, quiet time, and room for the next idea.</p>
 
-<img src="github_profile_animation.gif" width="48%" alt="Animated profile artwork" />
-<img src="assets/ascii-lofi.gif" width="48%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" />
+<img src="assets/ascii-lofi.gif" width="92%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" />
 
 </div>
 
