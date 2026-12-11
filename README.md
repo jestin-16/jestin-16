@@ -81,20 +81,12 @@ FOCUS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jestin-16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jestin-16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" width="42%" alt="Most used programming languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jestin-16&theme=tokyonight&hide_border=true&background=0d1117" width="49%" alt="GitHub streak" />
-<img src="assets/brain.gif" width="49%" alt="Animated brain visualization" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jestin-16&theme=tokyonight" width="90%" alt="GitHub profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jestin-16&theme=tokyonight" width="100%" alt="GitHub profile summary" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jestin-16&theme=tokyonight" width="48%" alt="Repositories by programming language" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jestin-16&theme=tokyonight" width="48%" alt="Most used language by commits" />
 
-<img src="https://github-profile-trophy-alpha.vercel.app/?username=jestin-16&theme=tokyonight&no-frame=true&column=6&margin-w=10" width="100%" alt="GitHub trophies" />
-
-### Contribution Graph
+### Contribution trail
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jestin-16/jestin-16/output/github-contribution-grid-snake-dark.svg" />
