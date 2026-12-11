@@ -33,10 +33,6 @@ Hi, I’m **Jestin Shaji**, an MCA student and backend-focused developer from Ke
 | Microservices and API design | Event management system |
 | Docker and cloud deployment | Student attendance automation |
 
-<div align="center">
-<img src="assets/ascii-pipeline.gif" width="92%" alt="Animated ASCII network of rotating geometric forms and flowing particles" />
-</div>
-
 ## Projects
 
 | Project | What it does | Stack |
@@ -47,7 +43,11 @@ Hi, I’m **Jestin Shaji**, an MCA student and backend-focused developer from Ke
 | **Magic Paints** | Service showcase with login and role-specific workflows | PHP · HTML · CSS · JavaScript |
 
 <div align="center">
-<img src="assets/ascii-projects.gif" width="92%" alt="Rotating shaded 3D ASCII torus with orbiting particles" />
+
+| <strong>System Network</strong> | <strong>Project Signal</strong> |
+|:---:|:---:|
+| <img src="assets/ascii-pipeline.gif" width="100%" alt="Animated ASCII network of rotating geometric forms and flowing particles" /> | <img src="assets/ascii-projects.gif" width="100%" alt="Rotating shaded 3D ASCII torus with orbiting particles" /> |
+
 </div>
 
 ## Tech Stack
@@ -100,8 +100,9 @@ Hi, I’m **Jestin Shaji**, an MCA student and backend-focused developer from Ke
 </a>
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="48%" alt="Random developer quote" />
 
-<img src="github_profile_animation.gif" width="92%" alt="Animated profile artwork" />
-<img src="assets/ascii-lofi.gif" width="92%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" />
+| <strong>Profile Artwork</strong> | <strong>Quiet Mode</strong> |
+|:---:|:---:|
+| <img src="github_profile_animation.gif" width="100%" alt="Animated profile artwork" /> | <img src="assets/ascii-lofi.gif" width="100%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" /> |
 
 </div>
 
