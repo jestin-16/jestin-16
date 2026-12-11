@@ -23,7 +23,7 @@ COLS, ROWS = 100, 20
 CELL_W, CELL_H = 9, 14.6
 WIDTH, HEIGHT = 900, 300
 FONT_SIZE = 14
-FPS, FRAMES = 16, 48
+FPS, FRAMES = 20, 60
 BG = "#070b16"
 
 COLORS = {
@@ -154,6 +154,18 @@ def city_frame(frame: int) -> Canvas:
     seeded_stars(c, phase)
     draw_planet(c, 76, 5.0, 8.2, 4.7, phase, colorful=True)
 
+    # Fine rain and reflections give the skyline a believable atmospheric depth.
+    rain_phase = (frame * 1.7) % 23
+    for i in range(42):
+        rx = (i * 29 + int(rain_phase * (1.2 + i % 3 * .12))) % COLS
+        ry = (i * 7 + int(rain_phase * 1.55)) % 18
+        c.put(rx, ry, "/" if i % 4 else ".", "indigo" if i % 5 else "blue", 1)
+    for i in range(9):
+        bx = int((i * 13 - frame * .35) % (COLS - 8))
+        if 18 <= bx < COLS:
+            c.put(bx, 18, "-", "gold" if i % 3 == 0 else "cyan", 5)
+            c.put(bx + 1, 18, ">", "white", 6)
+
     # A deterministic, layered skyline; windows pulse as a slow light sweep.
     buildings = [(0,5),(7,6),(15,4),(21,6),(31,5),(39,6),(49,5),(56,6),
                  (66,5),(73,6),(83,4),(89,6),(96,4)]
@@ -182,6 +194,9 @@ def city_frame(frame: int) -> Canvas:
 
     c.text(3, 9, "JESTIN SHAJI  /  MCA STUDENT  /  FULL-STACK DEVELOPER", "white", 9)
     c.text(4, 10, "JAVA  *  SPRING BOOT  *  REST API  *  KERALA, INDIA", "cyan", 9)
+    c.text(4, 12, ">", "gold", 9)
+    cursor = "_" if frame % 10 < 6 else " "
+    c.text(5, 12, "BUILDING  RELIABLE  SOFTWARE"[: max(0, 29 - int(frame * .13) % 30)] + cursor, "white", 9)
 
     # Slow atmospheric haze and river-like reflections beneath the skyline.
     for x in range(COLS):
@@ -221,6 +236,12 @@ def network_frame(frame: int) -> Canvas:
         x=int((i*23+2*math.sin(phase+i))*1)%COLS
         y=(i*11+3)%ROWS
         c.put(x,y,"." if i%3 else "+","indigo",0)
+    # A few slow particles cross the whole scene, adding depth between layers.
+    for i in range(10):
+        depth = .35 + (i % 4) * .18
+        px = int((i * 11 + frame * (.55 + depth)) % COLS)
+        py = int(6 + 5 * math.sin(phase * (1.2 + i*.03) + i))
+        c.put(px, py, "+" if i % 3 == 0 else ".", "cyan" if i % 2 else "violet", 1)
 
     cube=[(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]
     edges=[(0,1),(1,2),(2,3),(3,0),(4,5),(5,6),(6,7),(7,4),(0,4),(1,5),(2,6),(3,7)]
@@ -299,6 +320,12 @@ def torus_frame(frame: int) -> Canvas:
             tx=x-tail*math.sin(ang)*.9
             ty=y+tail*math.cos(ang)*.35
             c.put(round(tx),round(ty),"." if tail>2 else "+","violet",3)
+    # Distant dust drifts past the torus instead of sitting perfectly still.
+    for i in range(28):
+        x = int((i * 43 + frame * (0.25 + i % 5 * .04)) % COLS)
+        y = 2 + (i * 11 + int(2 * math.sin(phase + i))) % 16
+        if zbuf[y][x] == float("inf"):
+            c.put(x, y, "*" if i % 11 == 0 else ".", "white" if i % 9 == 0 else "indigo", 2)
     return c
 
 
@@ -307,6 +334,12 @@ def landscape_frame(frame: int) -> Canvas:
     phase=2*math.pi*frame/FRAMES
     seeded_stars(c,phase,75)
     draw_planet(c,23,5.0,6.2,3.6,phase,False)
+    # Slow bird silhouettes move in a loose formation above the ridge.
+    for i in range(5):
+        bx = int((61 + i * 5 + frame * .18) % (COLS - 4))
+        by = 6 + (i % 2) + int(.7 * math.sin(phase + i))
+        c.put(bx, by, "v" if i % 2 else "^", "white", 6)
+        c.put(bx + 1, by, ">" if i % 2 == 0 else "<", "violet", 5)
     # Clouds drift back and forth on sinusoidal paths, so the loop closes softly.
     for i,(base_x,base_y) in enumerate([(4,4),(52,3),(78,7)]):
         shift=int(round(3*math.sin(phase+i*1.7)))
@@ -374,6 +407,12 @@ def signoff_frame(frame: int) -> Canvas:
     sx=50+31*math.cos(phase)
     sy=9+7*math.sin(phase)
     c.put(round(sx),round(sy),"*","white",8)
+    # A fading wake makes orbital motion easier to read across the loop.
+    for tail in range(1,9):
+        old=phase-tail*.035
+        tx=50+31*math.cos(old)
+        ty=9+7*math.sin(old)
+        c.put(round(tx),round(ty),"+" if tail<4 else ".","pink" if tail<5 else "violet",7-tail//3)
     c.text(4,16,"THANK YOU FOR VISITING", "cyan",9)
     c.text(4,18,"KEEP MAKING THINGS THAT MATTER", "violet",9)
     return c
@@ -396,8 +435,8 @@ with tempfile.TemporaryDirectory(prefix="jestin-ascii-") as tmp:
             phase=2*math.pi*frame/FRAMES
             (seq/f"frame-{frame:03d}.svg").write_text(render(frame).svg(description),encoding="utf-8")
         out=ASSETS/filename
-        # Share a small global palette, use ordered dithering, and loop forever.
-        filt="fps=16,split[s0][s1];[s0]palettegen=max_colors=32:stats_mode=diff[p];[s1][p]paletteuse=dither=none"
+        # Share a restrained global palette and preserve clean, crisp glyph edges.
+        filt="fps=20,split[s0][s1];[s0]palettegen=max_colors=64:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=2"
         subprocess.run([
             FFMPEG,"-loglevel","error","-y","-framerate",str(FPS),"-i",str(seq/"frame-%03d.svg"),
             "-vf",filt,"-loop","0","-gifflags","+transdiff",str(out)
