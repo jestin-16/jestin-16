@@ -24,18 +24,18 @@ CELL_W, CELL_H = 9, 14.6
 WIDTH, HEIGHT = 900, 300
 FONT_SIZE = 14
 FPS, FRAMES = 20, 60
-BG = "#070b16"
+BG = "#0d1117"
 
 COLORS = {
-    "shadow": "#19223b",
-    "indigo": "#343d70",
-    "violet": "#675a9f",
-    "blue": "#638bcf",
-    "cyan": "#78dce3",
-    "teal": "#62bcae",
-    "pink": "#e392c8",
-    "gold": "#f0c981",
-    "white": "#d9e8f2",
+    "shadow": "#21262d",
+    "indigo": "#30363d",
+    "violet": "#a371f7",
+    "blue": "#58a6ff",
+    "cyan": "#79c0ff",
+    "teal": "#3fb950",
+    "pink": "#d2a8ff",
+    "gold": "#e3b341",
+    "white": "#c9d1d9",
 }
 
 
@@ -84,7 +84,7 @@ class Canvas:
     def svg(self, title: str) -> str:
         parts = [
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-label="{escape(title)}">',
-            f'<rect width="{WIDTH}" height="{HEIGHT}" fill="{BG}"/>',
+            f'<rect x="1" y="1" width="{WIDTH-2}" height="{HEIGHT-2}" rx="9" fill="{BG}" stroke="#30363d"/>',
             '<g font-family="JetBrains Mono, DejaVu Sans Mono, monospace" '
             f'font-size="{FONT_SIZE}" xml:space="preserve">',
         ]
@@ -201,7 +201,7 @@ def city_frame(frame: int) -> Canvas:
         for light in range(3):
             c.put(int(car_x) - light - 1, car_y, ".", "pink" if light == 0 else "violet", 6)
 
-    c.text(3, 9, "JESTIN SHAJI  /  MCA STUDENT  /  FULL-STACK DEVELOPER", "white", 9)
+    c.text(3, 9, "JESTIN SHAJI  /  MCA STUDENT  /  JAVA BACKEND DEVELOPER", "white", 9)
     c.text(4, 10, "JAVA  *  SPRING BOOT  *  REST API  *  KERALA, INDIA", "cyan", 9)
     c.text(4, 12, ">", "gold", 9)
     cursor = "_" if frame % 10 < 6 else " "
@@ -445,7 +445,7 @@ with tempfile.TemporaryDirectory(prefix="jestin-ascii-") as tmp:
             (seq/f"frame-{frame:03d}.svg").write_text(render(frame).svg(description),encoding="utf-8")
         out=ASSETS/filename
         # Share a restrained global palette and preserve clean, crisp glyph edges.
-        filt="fps=20,split[s0][s1];[s0]palettegen=max_colors=64:stats_mode=diff[p];[s1][p]paletteuse=dither=bayer:bayer_scale=2"
+        filt="fps=20,split[s0][s1];[s0]palettegen=max_colors=32:stats_mode=diff[p];[s1][p]paletteuse=dither=none"
         subprocess.run([
             FFMPEG,"-loglevel","error","-y","-framerate",str(FPS),"-i",str(seq/"frame-%03d.svg"),
             "-vf",filt,"-loop","0","-gifflags","+transdiff",str(out)

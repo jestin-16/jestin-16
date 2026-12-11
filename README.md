@@ -13,7 +13,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/i.jestin_)
 [![Portfolio](https://img.shields.io/badge/GitHub-jestin--16-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jestin-16)
 
-<img src="assets/ascii-coder.gif" width="96%" alt="Animated retro-futurist ASCII cityscape with moon, stars, and a neon skyline" />
+<img src="assets/ascii-coder.gif" width="92%" alt="Animated GitHub-dark ASCII cityscape with rain, moving traffic, and a moonlit skyline" />
 
 </div>
 
