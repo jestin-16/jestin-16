@@ -25,48 +25,37 @@ I’m an MCA student and backend-focused developer from Kerala, India. I enjoy t
 
 ## What I’m working on
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top"><strong>☕ Backend</strong><br />Advanced Java<br />Spring Boot</td>
-    <td width="33%" valign="top"><strong>🔌 APIs &amp; systems</strong><br />REST API design<br />Microservices</td>
-    <td width="34%" valign="top"><strong>☁️ Building</strong><br />Docker &amp; cloud<br />Event and attendance apps</td>
-  </tr>
-</table>
+- **Backend:** Advanced Java and Spring Boot
+- **APIs & systems:** REST API design and microservices
+- **Building:** Event management and barcode-based attendance apps
+- **Exploring:** Docker, cloud deployment, and clean architecture
 
 ## Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗓️ Event Management System</h3>
-      <p>Create events, manage registrations, and organize schedules.</p>
-      <p><strong>Focus</strong> · Full-stack · Java · Database</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 Student Attendance Automation</h3>
-      <p>Streamline attendance with a barcode-based workflow.</p>
-      <p><strong>Focus</strong> · React · Barcode · Backend</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Lab Management Database</h3>
-      <p>Organize laboratory resources and equipment allocation.</p>
-      <p><strong>Focus</strong> · SQL · Database design</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Magic Paints</h3>
-      <p>A painting-service site with login and role-specific workflows.</p>
-      <p><strong>Built with</strong> · PHP · HTML · CSS · JavaScript</p>
-    </td>
-  </tr>
-</table>
+### 🗓️ Event Management System
+Create events, manage registrations, and organize schedules.
+
+`Full-stack` · `Java` · `Database`
+
+### 📊 Student Attendance Automation
+Streamline attendance with a barcode-based workflow.
+
+`React` · `Barcode` · `Backend`
+
+### 🧪 Lab Management Database
+Organize laboratory resources and equipment allocation.
+
+`SQL` · `Database design`
+
+### 🎨 Magic Paints
+A painting-service site with login and role-specific workflows.
+
+`PHP` · `HTML` · `CSS` · `JavaScript`
 
 <div align="center">
 
-| <strong>System Network</strong> | <strong>Project Signal</strong> |
-|:---:|:---:|
-| <img src="assets/ascii-pipeline.gif" width="100%" alt="Animated ASCII network of rotating geometric forms and flowing particles" /> | <img src="assets/ascii-projects.gif" width="100%" alt="Rotating shaded 3D ASCII torus with orbiting particles" /> |
+<img src="assets/ascii-pipeline.gif" width="48%" alt="Animated ASCII network of rotating geometric forms and flowing particles" />
+<img src="assets/ascii-projects.gif" width="48%" alt="Rotating shaded 3D ASCII torus with orbiting particles" />
 
 </div>
 
@@ -120,9 +109,8 @@ I’m an MCA student and backend-focused developer from Kerala, India. I enjoy t
 </a>
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="48%" alt="Random developer quote" />
 
-| <strong>Profile Artwork</strong> | <strong>Quiet Mode</strong> |
-|:---:|:---:|
-| <img src="github_profile_animation.gif" width="100%" alt="Animated profile artwork" /> | <img src="assets/ascii-lofi.gif" width="100%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" /> |
+<img src="github_profile_animation.gif" width="48%" alt="Animated profile artwork" />
+<img src="assets/ascii-lofi.gif" width="48%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" />
 
 </div>
 
