@@ -19,29 +19,48 @@
 
 ## A little about me
 
-I’m a backend-focused developer who enjoys turning ideas into practical, reliable software. My current toolkit centers on **Java, Spring Boot, REST APIs, and databases**.
+I’m an MCA student and backend-focused developer from Kerala, India. I enjoy turning ideas into **practical, reliable software** with Java, Spring Boot, REST APIs, and databases.
 
-| **Currently** | **Exploring** |
-| --- | --- |
-| 🎓 MCA student building end-to-end applications | ☁️ Microservices, Docker, and cloud deployment |
-| 🤝 Open to internships and collaboration | 🧱 Clean architecture and dependable APIs |
+> 🎓 Building end-to-end applications &nbsp; · &nbsp; 🤝 Open to internships and collaboration
 
-## Current Focus
+## What I’m working on
 
-| Learning | Building |
-| --- | --- |
-| Advanced Java and Spring Boot | Healthcare web platform |
-| Microservices and API design | Event management system |
-| Docker and cloud deployment | Student attendance automation |
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top"><strong>☕ Backend</strong><br />Advanced Java<br />Spring Boot</td>
+    <td width="33%" valign="top"><strong>🔌 APIs &amp; systems</strong><br />REST API design<br />Microservices</td>
+    <td width="34%" valign="top"><strong>☁️ Building</strong><br />Docker &amp; cloud<br />Event and attendance apps</td>
+  </tr>
+</table>
 
 ## Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Event Management System** | Creates events, manages registrations, and organizes schedules | Full-stack · Java · Database |
-| **Student Attendance Automation** | Replaces manual attendance with barcode-based automation | React · Barcode · Backend |
-| **Lab Management Database** | Tracks laboratory resources and equipment allocation | SQL · Database design |
-| **Magic Paints** | Service showcase with login and role-specific workflows | PHP · HTML · CSS · JavaScript |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗓️ Event Management System</h3>
+      <p>Create events, manage registrations, and organize schedules.</p>
+      <p><strong>Focus</strong> · Full-stack · Java · Database</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Student Attendance Automation</h3>
+      <p>Streamline attendance with a barcode-based workflow.</p>
+      <p><strong>Focus</strong> · React · Barcode · Backend</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Lab Management Database</h3>
+      <p>Organize laboratory resources and equipment allocation.</p>
+      <p><strong>Focus</strong> · SQL · Database design</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Magic Paints</h3>
+      <p>A painting-service site with login and role-specific workflows.</p>
+      <p><strong>Built with</strong> · PHP · HTML · CSS · JavaScript</p>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
