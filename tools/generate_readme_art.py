@@ -189,6 +189,11 @@ def city_frame(frame: int) -> Canvas:
             for wy in range(top + 1, 18):
                 c.put(left + 1, wy, ".", "indigo", 1)
 
+    # A compact neon sign and rooftop antenna give the skyline a focal point.
+    c.text(42, 12, "[ JAVA ]", "pink" if math.sin(phase) > 0 else "violet", 5)
+    c.put(45, 8, "*" if math.sin(phase * 2) > .35 else "+", "gold", 5)
+    c.line(45, 9, 45, 11, "blue", "|", 2)
+
     # Foreground cars cross the wet street at different speeds and intervals.
     for lane, (offset, speed) in enumerate(((0, 1.8), (49, 1.25))):
         car_x = (frame * speed + offset) % (COLS + 14) - 14
@@ -214,6 +219,10 @@ def city_frame(frame: int) -> Canvas:
         c.put(x, y, "~" if x % 4 else ".", "teal" if x % 3 else "pink", 4)
         if (x + frame) % 13 < 2:
             c.put(x, 19, "*", "cyan", 4)
+        # Broken neon reflections stretch and contract with the passing traffic.
+        reflection = math.sin(x * .34 + phase * 2.5)
+        if reflection > .72 and (x + frame // 2) % 3:
+            c.put(x, 18, "=" if reflection > .9 else "-", "blue" if x % 2 else "violet", 3)
     # A short comet follows a cyclic path through the sky.
     comet_x = int(50 + 43 * math.sin(phase))
     comet_y = 2 + int(2 * math.cos(phase * 2))
@@ -285,6 +294,12 @@ def network_frame(frame: int) -> Canvas:
             x=p0[0]+(p1[0]-p0[0])*t
             y=p0[1]+(p1[1]-p0[1])*t-3.1*math.sin(math.pi*t)
             c.put(round(x),round(y),"*","white",7)
+    # A soft pulse travels around each form, briefly lighting its nearest edges.
+    for ci, center in enumerate(centers):
+        pulse = .5 + .5 * math.sin(phase * 2 + ci * 1.8)
+        radius = 2 + round(2 * pulse)
+        for dx, dy, glyph in ((0,-radius,"."),(radius,0,"+"),(0,radius,"."),(-radius,0,"+")):
+            c.put(center[0] + dx, center[1] + dy, glyph, "cyan" if pulse > .5 else "violet", 2)
     return c
 
 
@@ -329,6 +344,13 @@ def torus_frame(frame: int) -> Canvas:
             tx=x-tail*math.sin(ang)*.9
             ty=y+tail*math.cos(ang)*.35
             c.put(round(tx),round(ty),"." if tail>2 else "+","violet",3)
+    # A faint, wide orbit adds scale and makes the ring's rotation easier to read.
+    for i in range(100):
+        ang = 2 * math.pi * i / 100 + phase * .35
+        x = 50 + 39 * math.cos(ang)
+        y = 10 + 8 * math.sin(ang)
+        if i % 4 == 0:
+            c.put(round(x), round(y), "." if i % 8 else "+", "indigo", 1)
     # Distant dust drifts past the torus instead of sitting perfectly still.
     for i in range(28):
         x = int((i * 43 + frame * (0.25 + i % 5 * .04)) % COLS)
@@ -392,6 +414,12 @@ def landscape_frame(frame: int) -> Canvas:
                 c.put(x,y,ch,color,5)
             elif (x+y*3+frame//2)%19==0:
                 c.put(x,y,".","gold" if y<18 else "violet",4)
+    # Fireflies skim the shoreline in a slow, looping drift.
+    for i in range(12):
+        x = (i * 9 + int(2 * math.sin(phase + i * .7))) % COLS
+        y = 15 + (i % 3)
+        if math.sin(phase * 2 + i) > .15:
+            c.put(x, y, "." if i % 3 else "*", "gold" if i % 2 else "cyan", 6)
     # A narrow moonlit reflection stretches downward from the moon.
     reflection=23
     for y in range(16,20):
@@ -424,6 +452,8 @@ def signoff_frame(frame: int) -> Canvas:
         c.put(round(tx),round(ty),"+" if tail<4 else ".","pink" if tail<5 else "violet",7-tail//3)
     c.text(4,16,"THANK YOU FOR VISITING", "cyan",9)
     c.text(4,18,"KEEP MAKING THINGS THAT MATTER", "violet",9)
+    c.text(4,15,"~  *  ~  *  ~  *  ~  *  ~", "indigo",5)
+    c.text(4,19,"<================================>", "indigo",5)
     return c
 
 
