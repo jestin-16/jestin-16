@@ -152,186 +152,135 @@ def city_frame(frame: int) -> Canvas:
     c = Canvas()
     phase = 2 * math.pi * frame / FRAMES
     seeded_stars(c, phase)
-    draw_planet(c, 76, 5.0, 8.2, 4.7, phase, colorful=True)
+    # A rain-streaked window opens onto a hilly Kerala night.
+    c.line(3, 2, 15, 2, "indigo", "-", 1)
+    c.line(25, 2, 36, 2, "indigo", "-", 1)
+    c.line(2, 3, 2, 8, "indigo", "|", 1)
+    c.line(36, 4, 36, 12, "indigo", "|", 1)
+    c.line(19, 3, 19, 11, "indigo", "|", 1)
+    c.line(4, 12, 14, 12, "indigo", "-", 1)
+    c.line(23, 12, 35, 12, "indigo", "-", 1)
+    draw_planet(c, 29, 5, 3.2, 2.2, phase, False)
+    for x in range(4, 35):
+        ridge = 10 + int(1.3 * math.sin(x * .31) + .7 * math.sin(x * .77))
+        c.put(x, ridge, "/" if x % 2 else "\\", "teal", 3)
+    for i in range(24):
+        x = 4 + (i * 13 + int(2 * math.sin(phase + i))) % 31
+        y = 3 + (i * 7 + frame // (2 + i % 3)) % 8
+        c.put(x, y, "." if i % 4 else "'", "blue" if i % 3 else "cyan", 2)
 
-    # Fast, slanted rain makes the weather readable even at a glance.
-    for i in range(68):
-        speed = 1.0 + (i % 4) * .22
-        rx = (i * 29 + int(frame * speed * .42)) % COLS
-        ry = (i * 7 + int(frame * speed)) % 18
-        c.put(rx, ry, "/" if i % 4 else ".", "indigo" if i % 5 else "blue", 1)
-        if i % 3 == 0 and ry > 0:
-            c.put((rx - 1) % COLS, ry - 1, ".", "indigo", 1)
-
-    # A deterministic, layered skyline; windows pulse as a slow light sweep.
-    buildings = [(0,5),(7,6),(15,4),(21,6),(31,5),(39,6),(49,5),(56,6),
-                 (66,5),(73,6),(83,4),(89,6),(96,4)]
-    for bi, (left, bh) in enumerate(buildings):
-        right = min(COLS - 1, left + (5 + (bi * 3) % 5))
-        top = 17 - bh
-        edge = "blue" if bi % 3 else "violet"
-        c.line(left, top, left, 18, edge, "|", 2)
-        c.line(left, top, right, top, edge, "-", 2)
-        c.line(right, top, right, 18, edge, "|", 2)
-        c.put(left, top, "+", "cyan", 3)
-        c.put(right, top, "+", "blue", 3)
-        if bi % 2 == 0 and top > 3:
-            c.line((left + right)//2, top - 2, (left + right)//2, top, "violet", "|", 2)
-            c.put((left + right)//2, top - 2, "^", "pink", 2)
-        for wy in range(top + 2, 18, 2):
-            for wx in range(left + 2, right, 3):
-                pulse = math.sin(phase + bi * .8 + wx * .23 + wy)
-                if pulse > -.45:
-                    c.put(wx, wy, ":" if pulse < .35 else "*",
-                          "gold" if (bi + wx) % 4 == 0 else "cyan", 3)
-        # Fine vertical facade texture.
-        if right - left > 5:
-            for wy in range(top + 1, 18):
-                c.put(left + 1, wy, ".", "indigo", 1)
-
-    # A compact neon sign and rooftop antenna give the skyline a focal point.
-    c.text(42, 12, "[ JAVA ]", "pink" if math.sin(phase) > 0 else "violet", 5)
-    c.put(45, 8, "*" if math.sin(phase * 2) > .35 else "+", "gold", 5)
-    c.line(45, 9, 45, 11, "blue", "|", 2)
-
-    # Foreground cars cross the wet street at different speeds and intervals.
-    for lane, (offset, speed) in enumerate(((0, 1.8), (49, 1.25))):
-        car_x = (frame * speed + offset) % (COLS + 14) - 14
-        car_y = 17 + lane % 2
-        car = "<==[o]====>" if lane == 0 else "<=[@]====>"
-        for i, char in enumerate(car):
-            x = int(car_x) + i
-            color = "gold" if char in "o@" else ("white" if char == ">" else "cyan")
-            c.put(x, car_y, char, color, 7)
-        for light in range(3):
-            c.put(int(car_x) - light - 1, car_y, ".", "pink" if light == 0 else "violet", 6)
-
-    c.text(3, 9, "JESTIN SHAJI  /  MCA STUDENT  /  JAVA BACKEND DEVELOPER", "white", 9)
-    c.text(4, 10, "JAVA  *  SPRING BOOT  *  REST API  *  KERALA, INDIA", "cyan", 9)
-    c.text(4, 12, ">", "gold", 9)
-    cursor = "_" if frame % 10 < 6 else " "
-    c.text(5, 12, "BUILDING  RELIABLE  SOFTWARE" + cursor, "white", 9)
-
-    # Slow atmospheric haze and river-like reflections beneath the skyline.
+    # A quiet coding desk: screen glow, a few Java lines, and an unfinished cup.
+    c.line(50, 3, 70, 3, "indigo", "-", 1)
+    c.line(79, 3, 86, 3, "indigo", "-", 1)
+    c.line(48, 5, 48, 11, "indigo", "|", 1)
+    c.line(88, 5, 88, 10, "indigo", "|", 1)
+    c.line(53, 12, 66, 12, "blue", "-", 1)
+    c.line(73, 12, 86, 12, "blue", "-", 1)
+    c.text(51, 4, "class ApiService {", "cyan", 7)
+    c.text(53, 6, "@GetMapping(\"/events\")", "violet", 7)
+    c.text(54, 8, "return usefulThings;", "white", 7)
+    c.text(51, 10, "}", "cyan", 7)
+    cursor = "_" if frame % 12 < 7 else " "
+    c.put(71, 10, cursor, "gold", 8)
+    c.line(66, 13, 69, 15, "blue", "\\", 2)
+    c.line(70, 15, 73, 13, "blue", "/", 2)
+    c.line(34, 16, 52, 16, "indigo", "-", 2)
+    c.line(58, 16, 94, 16, "indigo", "-", 2)
+    c.line(39, 17, 52, 17, "indigo", "-", 1)
+    c.line(60, 17, 90, 17, "indigo", "-", 1)
+    # A developer leans into the work, just outside the screen's glow.
+    c.put(42, 8, "o", "white", 5); c.put(43, 8, ")", "cyan", 5)
+    c.put(41, 8, ".", "violet", 5)
+    c.text(40, 9, "\\|", "blue", 5)
+    c.text(40, 10, " /\\", "blue", 5)
+    c.text(42, 13, "\\___/", "indigo", 3)
+    # A little plant and a warm desk lamp break up the screen's straight edges.
+    c.put(92, 14, "(", "gold", 5); c.put(93, 14, ")", "gold", 5)
+    c.put(93, 15, "|", "gold", 5); c.put(91, 16, "_", "gold", 5)
+    for x, y, char in ((6,14,"."),(7,13,"/"),(8,14,"\\"),(5,13,"\\"),(9,13,"/")):
+        c.put(x, y, char, "teal", 5)
     for x in range(COLS):
-        wave = math.sin(x * .19 + phase) + .5 * math.sin(x * .07 - phase * 2)
-        y = 18 + int((wave + 1.5) * .45)
-        c.put(x, y, "~" if x % 4 else ".", "teal" if x % 3 else "pink", 4)
-        if (x + frame) % 13 < 2:
-            c.put(x, 19, "*", "cyan", 4)
-        # Broken neon reflections stretch and contract with the passing traffic.
-        reflection = math.sin(x * .34 + phase * 2.5)
-        if reflection > .72 and (x + frame // 2) % 3:
-            c.put(x, 18, "=" if reflection > .9 else "-", "blue" if x % 2 else "violet", 3)
-    # A short comet follows a cyclic path through the sky.
-    comet_x = int(50 + 43 * math.sin(phase))
-    comet_y = 2 + int(2 * math.cos(phase * 2))
-    tail_dir = -1 if math.cos(phase) >= 0 else 1
-    for tail in range(5):
-        c.put(comet_x + tail_dir * tail, comet_y + tail // 3, "*" if tail == 0 else ".", "white" if tail == 0 else "pink", 6)
+        if math.sin(x * .22 + phase) > .87:
+            c.put(x, 18, "~", "indigo", 1)
     return c
-
-
-def rotate3(p: tuple[float,float,float], a: float, b: float, d: float) -> tuple[float,float,float]:
-    x,y,z=p
-    y,z=y*math.cos(a)-z*math.sin(a), y*math.sin(a)+z*math.cos(a)
-    x,z=x*math.cos(b)+z*math.sin(b), -x*math.sin(b)+z*math.cos(b)
-    x,y=x*math.cos(d)-y*math.sin(d), x*math.sin(d)+y*math.cos(d)
-    return x,y,z
-
-
-def project(p: tuple[float,float,float], center: tuple[float,float], sx: float, sy: float) -> tuple[float,float,float]:
-    x,y,z=p
-    focal=4.5/(z+5.8)
-    return center[0]+x*focal*sx, center[1]-y*focal*sy, z
 
 
 def network_frame(frame: int) -> Canvas:
     c = Canvas()
     phase = 2 * math.pi * frame / FRAMES
-    c.text(3, 2, "JAVA BACKEND  /  REQUEST TO DATABASE", "white", 9)
-
-    # Show the actual service path named in the profile instead of abstract shapes.
-    nodes = [(5, 7, 23, "REST API", "HTTP / JSON", "blue"),
-             (38, 7, 26, "SPRING BOOT", "BUSINESS LOGIC", "cyan"),
-             (75, 7, 20, "DATABASE", "SQL / DATA", "violet")]
-    for x, y, width, title, subtitle, color in nodes:
-        right, bottom = x + width, y + 6
-        c.line(x, y, right, y, color, "-", 3)
-        c.line(x, bottom, right, bottom, color, "-", 3)
-        c.line(x, y, x, bottom, color, "|", 3)
-        c.line(right, y, right, bottom, color, "|", 3)
-        for px, py, glyph in ((x,y,"+"),(right,y,"+"),(x,bottom,"+"),(right,bottom,"+")):
-            c.put(px, py, glyph, "white", 4)
-        c.text(x + 2, y + 2, title, "white", 8)
-        c.text(x + 2, y + 4, subtitle, color, 7)
-
-    # Moving packets travel across both links and reverse for the response.
-    for link, (start, end) in enumerate(((29, 38), (65, 75))):
-        c.line(start, 10, end, 10, "indigo", ".", 1)
+    # Three little code-shaped landmarks linked by a loose, winding request path.
+    c.text(10, 4, "GET /events", "indigo", 6)
+    c.text(44, 4, "@Service", "violet", 7)
+    c.text(80, 4, "SQL", "indigo", 7)
+    c.text(12, 8, "{", "cyan", 8); c.text(19, 8, "}", "cyan", 8)
+    c.text(13, 10, "REST", "white", 7)
+    c.text(46, 9, "(@)", "pink", 8)
+    c.text(44, 11, "Spring", "white", 7)
+    c.text(80, 8, ".----..", "blue", 5)
+    c.text(80, 9, "| || | |", "cyan", 5)
+    c.text(80, 10, "'----'", "blue", 5)
+    # Curved dotted paths breathe gently; small packets move along them.
+    links = [((22, 10), (42, 10), -2.2), ((60, 10), (78, 10), 2.0)]
+    for link, (p0, p1, bend) in enumerate(links):
+        for j in range(25):
+            t = j / 24
+            x = p0[0] + (p1[0] - p0[0]) * t
+            y = p0[1] + bend * math.sin(math.pi * t) + .18 * math.sin(t * math.pi * 4 + link)
+            c.put(round(x), round(y), "~" if j % 5 == 0 else ".", "blue" if j % 4 == 0 else "indigo", 2)
         for k in range(3):
-            t = (frame / FRAMES + k / 3 + link * .18) % 1
-            x = round(start + (end - start) * t)
-            c.put(x, 10, ">" if k == 0 else "*", "gold" if k == 0 else "cyan", 6)
-        for k in range(2):
-            t = (frame / FRAMES + k / 2 + .5) % 1
-            x = round(end - (end - start) * t)
-            c.put(x, 12, "<" if k == 0 else ".", "violet", 5)
-        c.text(start, 15, "REQ", "violet", 5)
-        c.text(end - 3, 15, "RES", "violet", 5)
-
-    c.text(23, 18, "JAVA  *  SPRING BOOT  *  REST APIs  *  DATABASES", "cyan", 8)
+            t = (frame / FRAMES + k / 3 + link * .27) % 1
+            x = p0[0] + (p1[0] - p0[0]) * t
+            y = p0[1] + bend * math.sin(math.pi * t)
+            c.put(round(x), round(y), "*" if k == 0 else ".", "gold" if k == 0 else "cyan", 6)
+    # A response drifts back with a tiny, different pulse.
+    for k in range(3):
+        x = round(79 - 68 * ((frame / FRAMES + k / 3 + .5) % 1))
+        c.put(x, 13, "<" if k == 0 else ".", "violet" if k == 0 else "indigo", 4)
     return c
 
 
-def torus_frame(frame: int) -> Canvas:
+def projects_frame(frame: int) -> Canvas:
     c = Canvas()
     phase = 2 * math.pi * frame / FRAMES
-    c.text(3, 2, "SELECTED WORK  /  BUILT TO BE USEFUL", "white", 9)
-    panels = [(1, "EVENT MANAGEMENT", "JAVA + DATABASE"),
-              (25, "ATTENDANCE AUTO", "BARCODE FLOW"),
-              (49, "LAB DATABASE", "SQL + RESOURCES"),
-              (73, "MAGIC PAINTS", "PHP + WEB")]
-    for i, (x, title, stack) in enumerate(panels):
-        pulse = .5 + .5 * math.sin(phase + i * math.pi / 2)
-        edge = "cyan" if pulse > .58 else "blue"
-        right, top, bottom = x + 21, 5, 17
-        c.line(x, top, right, top, edge, "-", 3)
-        c.line(x, bottom, right, bottom, edge, "-", 3)
-        c.line(x, top, x, bottom, edge, "|", 3)
-        c.line(right, top, right, bottom, edge, "|", 3)
-        for px, py in ((x,top),(right,top),(x,bottom),(right,bottom)):
-            c.put(px, py, "+", "white", 4)
-        c.text(x + 2, 15, title, "white", 8)
-        c.text(x + 2, 18, stack, "cyan" if pulse > .5 else "violet", 7)
-
-        # Four compact ASCII icons represent the actual README projects.
-        if i == 0:  # Events calendar
-            c.text(x + 7, 7, "+----------+", "violet", 5)
-            c.text(x + 7, 8, "|  EVENT   |", "cyan", 5)
-            c.text(x + 7, 9, "+----------+", "violet", 5)
-            c.text(x + 8, 10, "| 12 | 18 |", "white", 5)
-            c.text(x + 8, 11, "| 20 | 27 |", "white", 5)
-            c.text(x + 7, 12, "+----------+", "violet", 5)
-        elif i == 1:  # Barcode attendance scan
-            c.text(x + 5, 7, ".------------.", "violet", 5)
-            c.text(x + 5, 8, "| ||| || ||| |", "white", 5)
-            c.text(x + 5, 9, "| || ||| ||| |", "cyan", 5)
-            c.text(x + 5, 10, "| ||| || ||| |", "white", 5)
-            c.text(x + 5, 11, "'------------'", "violet", 5)
-            scan = x + 6 + round(10 * ((frame % 30) / 29))
-            c.line(scan, 7, scan, 11, "gold", "|", 7)
-        elif i == 2:  # Database / equipment shelves
-            for row, glyph in enumerate((".==========.", "| [##] [##] |", "| [##] [  ] |", "'==========''")):
-                c.text(x + 5, 8 + row, glyph, "cyan" if row % 2 else "violet", 5)
-            c.text(x + 9, 13, "LAB DB", "white", 5)
-        else:  # Paint brush
-            c.text(x + 6, 7, "~~~~~####", "pink", 5)
-            c.text(x + 9, 8, "\\  ||", "white", 5)
-            c.text(x + 10, 9, "\\ ||", "cyan", 5)
-            c.text(x + 11, 10, "\\||", "white", 5)
-            c.text(x + 12, 11, "\\|", "pink", 5)
-            c.text(x + 8, 12, "[ PAINT ]", "violet", 5)
+    # An open, uneven row of tiny project sketches, without card frames.
+    origins = [10, 33, 57, 81]
+    for i, x in enumerate(origins):
+        pulse = .5 + .5 * math.sin(phase + i * 1.6)
+        glint = "gold" if pulse > .88 else "indigo"
+        if i == 0:  # A calendar page for event planning.
+            c.text(x + 2, 7, ".------.", "violet", 4)
+            c.text(x + 2, 8, "|  +   |", "cyan", 4)
+            c.text(x + 2, 9, "| . .  |", "white", 4)
+            c.text(x + 2, 10, "|  . . |", "white", 4)
+            c.text(x + 2, 11, "'------'", "violet", 4)
+            c.put(x + 5, 6, "o", "gold", 5); c.put(x + 9, 6, "o", "gold", 5)
+            c.text(x, 14, "EVENTS", "cyan", 7)
+        elif i == 1:  # A barcode being scanned for attendance.
+            for j in range(13):
+                height = 4 + (j * 7 % 3)
+                c.line(x + j, 7, x + j, 7 + height, "white" if j % 3 else "violet", "|", 4)
+            scan_x = x + round(12 * ((frame % 30) / 29))
+            c.line(scan_x, 6, scan_x, 13, "gold", "|", 6)
+            c.text(x - 1, 14, "ATTENDANCE", "cyan", 7)
+        elif i == 2:  # Lab glassware and an open shelf.
+            c.text(x + 1, 7, "_     _", "violet", 4)
+            c.text(x + 1, 8, "| |   | |", "cyan", 4)
+            c.text(x + 1, 9, "|:|   |:|", "blue", 4)
+            c.text(x + 1, 10, "|_|   |_|", "violet", 4)
+            c.line(x, 12, x + 14, 12, "indigo", "-", 2)
+            c.text(x, 14, "LAB DATABASE", "cyan", 7)
+        else:  # A freehand brush leaves a little ribbon of paint.
+            c.text(x + 1, 7, "~~~", "pink", 4)
+            c.text(x + 3, 8, "\\", "white", 4)
+            c.text(x + 4, 9, "\\", "cyan", 4)
+            c.text(x + 5, 10, "\\", "white", 4)
+            c.text(x + 6, 11, "\\", "pink", 4)
+            c.text(x + 1, 14, "MAGIC PAINTS", "cyan", 7)
+        c.put(x + 11, 5 + int(2 * pulse), "*", glint, 5)
+    # A dotted, wandering thread loosely ties the sketches together.
+    for x in range(8, 94, 2):
+        y = 17 + round(.7 * math.sin(x * .23 + phase))
+        c.put(x, y, "." if x % 6 else "~", "indigo", 1)
     return c
 
 
@@ -340,7 +289,6 @@ def landscape_frame(frame: int) -> Canvas:
     phase=2*math.pi*frame/FRAMES
     seeded_stars(c,phase,75)
     draw_planet(c,23,5.0,6.2,3.6,phase,False)
-    c.text(61, 2, "KERALA  /  WESTERN GHATS", "cyan", 7)
     # Slow bird silhouettes move in a loose formation above the ridge.
     for i in range(5):
         bx = int((61 + i * 5 + frame * .18) % (COLS - 4))
@@ -418,35 +366,41 @@ def signoff_frame(frame: int) -> Canvas:
     c=Canvas()
     phase=2*math.pi*frame/FRAMES
     seeded_stars(c,phase,70)
-    draw_planet(c,75,9,8,5,phase,True)
-    # An orbiting luminous point traces a smooth, repeatable ellipse.
-    for i in range(80):
-        a=2*math.pi*i/80+phase
-        x=50+31*math.cos(a)
-        y=9+7*math.sin(a)
-        c.put(round(x),round(y),"." if i%4 else "+","violet",2)
-    sx=50+31*math.cos(phase)
-    sy=9+7*math.sin(phase)
-    c.put(round(sx),round(sy),"*","white",8)
-    # A fading wake makes orbital motion easier to read across the loop.
-    for tail in range(1,9):
-        old=phase-tail*.035
-        tx=50+31*math.cos(old)
-        ty=9+7*math.sin(old)
-        c.put(round(tx),round(ty),"+" if tail<4 else ".","pink" if tail<5 else "violet",7-tail//3)
-    c.text(4,16,"THANKS FOR STOPPING BY", "cyan",9)
-    c.text(4,18,"JESTIN SHAJI  /  KERALA, INDIA", "violet",9)
-    c.text(4,15,"~  *  ~  *  ~  *  ~  *  ~", "indigo",5)
-    c.text(4,19,"<================================>", "indigo",5)
+    # A quiet shoreline silhouette with a small fishing boat under a moon.
+    draw_planet(c,77,5,4.2,3.0,phase,False)
+    for x in range(COLS):
+        shore = 12 + round(1.0 * math.sin(x * .09) + .6 * math.sin(x * .23 + .8))
+        c.put(x, shore, "_" if x % 4 else "~", "teal", 3)
+        for y in range(shore + 1, ROWS):
+            ripple = math.sin(x * .25 + y * .8 + phase)
+            if ripple > .78 and (x + y) % 3:
+                c.put(x, y, "~" if y % 2 else "-", "blue" if y > 15 else "indigo", 2)
+    # Two palms lean into the breeze; the boat rocks almost imperceptibly.
+    for base_x, top_y, lean in ((8, 7, 1), (94, 8, -1)):
+        for step in range(6):
+            c.put(base_x + lean * (step // 4), top_y + step, "|", "teal", 5)
+        for dx, dy, glyph in ((-4,1,"/"),(-3,0,"/"),(-2,0,"/"),(-1,1,"/"),
+                              (1,1,"\\"),(2,0,"\\"),(3,0,"\\"),(4,1,"\\")):
+            c.put(base_x + dx, top_y + dy, glyph, "teal", 5)
+    boat_x = 49 + round(2 * math.sin(phase))
+    c.text(boat_x - 5, 13, "\\______/", "gold", 6)
+    c.text(boat_x - 2, 12, "o", "white", 6)
+    # A slow shooting star crosses the sky on a closed, gentle arc.
+    sx = 43 + round(18 * math.sin(phase))
+    sy = 4 + round(2 * math.cos(phase))
+    for tail in range(5):
+        c.put(sx - tail, sy - tail // 3, "*" if tail == 0 else ".", "white" if tail == 0 else "violet", 5)
+    c.text(4, 17, "THANKS FOR STOPPING BY", "cyan", 8)
+    c.text(4, 19, "- JESTIN SHAJI, KERALA", "violet", 7)
     return c
 
 
 SCENES = {
     "ascii-coder.gif": ("ASCII night scene introducing Jestin Shaji, Java backend developer in Kerala", city_frame),
     "ascii-pipeline.gif": ("ASCII Java backend flow from REST API through Spring Boot to a database", network_frame),
-    "ascii-projects.gif": ("ASCII showcase of Jestin's event, attendance, lab database, and painting projects", torus_frame),
+    "ascii-projects.gif": ("ASCII showcase of Jestin's event, attendance, lab database, and painting projects", projects_frame),
     "ascii-lofi.gif": ("Relaxing ASCII moonlit Kerala landscape with Western Ghats, palms, and lake", landscape_frame),
-    "ascii-signoff.gif": ("ASCII orbiting planet with a thank-you from Jestin in Kerala", signoff_frame),
+    "ascii-signoff.gif": ("Hand-drawn ASCII Kerala shore at night with palms, a rocking boat, and a thank-you from Jestin", signoff_frame),
 }
 
 with tempfile.TemporaryDirectory(prefix="jestin-ascii-") as tmp:

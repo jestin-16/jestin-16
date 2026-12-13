@@ -13,7 +13,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/i.jestin_)
 [![Portfolio](https://img.shields.io/badge/GitHub-jestin--16-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jestin-16)
 
-<img src="assets/ascii-coder.gif" width="92%" alt="Animated ASCII night scene introducing Jestin Shaji, Java backend developer in Kerala" />
+<img src="assets/ascii-coder.gif" width="92%" alt="Animated ASCII scene of a Java developer coding at a desk on a rainy Kerala night" />
 
 </div>
 
@@ -116,7 +116,7 @@ Open to internships, interesting projects, and opportunities to learn and grow.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jestin_Shaji-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/JestinShaji)
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/i.jestin_)
 
-<img src="assets/ascii-signoff.gif" width="92%" alt="ASCII orbiting planet with a thank-you from Jestin Shaji in Kerala" />
+<img src="assets/ascii-signoff.gif" width="92%" alt="Hand-drawn ASCII Kerala shore at night with palms, a rocking boat, and a thank-you from Jestin" />
 
 <img src="https://raw.githubusercontent.com/karamazovjk/karamazovjk/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
 
