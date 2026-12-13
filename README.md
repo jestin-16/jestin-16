@@ -13,7 +13,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/i.jestin_)
 [![Portfolio](https://img.shields.io/badge/GitHub-jestin--16-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jestin-16)
 
-<img src="assets/ascii-coder.gif" width="92%" alt="Animated GitHub-dark ASCII cityscape with rain, moving traffic, and a moonlit skyline" />
+<img src="assets/ascii-coder.gif" width="92%" alt="Animated ASCII night scene introducing Jestin Shaji, Java backend developer in Kerala" />
 
 </div>
 
@@ -58,8 +58,8 @@ FOCUS
 
 <div align="center">
 
-<img src="assets/ascii-pipeline.gif" width="48%" alt="Animated ASCII network of rotating geometric forms and flowing particles" />
-<img src="assets/ascii-projects.gif" width="48%" alt="Rotating shaded 3D ASCII torus with orbiting particles" />
+<img src="assets/ascii-pipeline.gif" width="48%" alt="Animated ASCII Java backend flow from REST API through Spring Boot to a database" />
+<img src="assets/ascii-projects.gif" width="48%" alt="Animated ASCII showcase of event management, barcode attendance, lab database, and Magic Paints projects" />
 
 </div>
 
@@ -102,7 +102,7 @@ FOCUS
 
 <p>A little music, quiet time, and room for the next idea.</p>
 
-<img src="assets/ascii-lofi.gif" width="92%" alt="Relaxing ASCII mountain lake with a full moon, drifting clouds, and moving water" />
+<img src="assets/ascii-lofi.gif" width="92%" alt="Relaxing ASCII moonlit Kerala landscape with Western Ghats, coconut palms, drifting clouds, and lake" />
 
 </div>
 
@@ -116,7 +116,7 @@ Open to internships, interesting projects, and opportunities to learn and grow.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jestin_Shaji-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/JestinShaji)
 [![Instagram](https://img.shields.io/badge/Instagram-i.jestin_-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/i.jestin_)
 
-<img src="assets/ascii-signoff.gif" width="92%" alt="Minimal ASCII planet with a moving orbital star and a thank-you message" />
+<img src="assets/ascii-signoff.gif" width="92%" alt="ASCII orbiting planet with a thank-you from Jestin Shaji in Kerala" />
 
 <img src="https://raw.githubusercontent.com/karamazovjk/karamazovjk/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
 

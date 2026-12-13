@@ -247,116 +247,91 @@ def project(p: tuple[float,float,float], center: tuple[float,float], sx: float, 
 
 
 def network_frame(frame: int) -> Canvas:
-    c=Canvas()
-    phase=2*math.pi*frame/FRAMES
-    # Ambient motes orbit the composition on smooth, closed paths.
-    for i in range(44):
-        x=int((i*23+2*math.sin(phase+i))*1)%COLS
-        y=(i*11+3)%ROWS
-        c.put(x,y,"." if i%3 else "+","indigo",0)
-    # A few slow particles cross the whole scene, adding depth between layers.
-    for i in range(10):
-        depth = .35 + (i % 4) * .18
-        px = int((i * 11 + frame * (.55 + depth)) % COLS)
-        py = int(6 + 5 * math.sin(phase * (1.2 + i*.03) + i))
-        c.put(px, py, "+" if i % 3 == 0 else ".", "cyan" if i % 2 else "violet", 1)
+    c = Canvas()
+    phase = 2 * math.pi * frame / FRAMES
+    c.text(3, 2, "JAVA BACKEND  /  REQUEST TO DATABASE", "white", 9)
 
-    cube=[(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1)]
-    edges=[(0,1),(1,2),(2,3),(3,0),(4,5),(5,6),(6,7),(7,4),(0,4),(1,5),(2,6),(3,7)]
-    centers=[(18,10),(50,9),(82,10)]
-    all_vertices=[]
-    for ci, center in enumerate(centers):
-        a=phase+ci*.7
-        b=phase+ci*1.2
-        verts=[project(rotate3(v,a,b,phase),center,9,5.1) for v in cube]
-        all_vertices.append(verts)
-        edgecolor=["blue","cyan","violet"][ci]
-        for ei,(u,v) in enumerate(edges):
-            x0,y0,z0=verts[u]; x1,y1,z1=verts[v]
-            c.line(x0,y0,x1,y1,edgecolor, "-" if abs(y1-y0)<abs(x1-x0)*.35 else None, 2)
-            # A small glint travels along each edge, phase-offset for fluid flow.
-            t=(frame/FRAMES*2 + ei/len(edges) + ci*.19)%1
-            px=x0+(x1-x0)*t; py=y0+(y1-y0)*t
-            c.put(round(px),round(py),"*", "white" if ei%3==0 else "pink", 5)
-        for vi,(x,y,z) in enumerate(verts):
-            c.put(round(x),round(y),"@" if vi==0 else "o", "white" if vi==0 else ["cyan","pink","gold"][ci], 6)
+    # Show the actual service path named in the profile instead of abstract shapes.
+    nodes = [(5, 7, 23, "REST API", "HTTP / JSON", "blue"),
+             (38, 7, 26, "SPRING BOOT", "BUSINESS LOGIC", "cyan"),
+             (75, 7, 20, "DATABASE", "SQL / DATA", "violet")]
+    for x, y, width, title, subtitle, color in nodes:
+        right, bottom = x + width, y + 6
+        c.line(x, y, right, y, color, "-", 3)
+        c.line(x, bottom, right, bottom, color, "-", 3)
+        c.line(x, y, x, bottom, color, "|", 3)
+        c.line(right, y, right, bottom, color, "|", 3)
+        for px, py, glyph in ((x,y,"+"),(right,y,"+"),(x,bottom,"+"),(right,bottom,"+")):
+            c.put(px, py, glyph, "white", 4)
+        c.text(x + 2, y + 2, title, "white", 8)
+        c.text(x + 2, y + 4, subtitle, color, 7)
 
-    # Curved links connect the rotating forms into one flowing network.
-    for ci in range(2):
-        p0=centers[ci]; p1=centers[ci+1]
-        pts=[]
-        for j in range(31):
-            t=j/30
-            pts.append((p0[0]+(p1[0]-p0[0])*t, p0[1]+(p1[1]-p0[1])*t-3.1*math.sin(math.pi*t)))
-        for a,b in zip(pts,pts[1:]): c.line(*a,*b,"violet",".",1)
+    # Moving packets travel across both links and reverse for the response.
+    for link, (start, end) in enumerate(((29, 38), (65, 75))):
+        c.line(start, 10, end, 10, "indigo", ".", 1)
         for k in range(3):
-            t=(frame/FRAMES*2+k/3+ci*.23)%1
-            x=p0[0]+(p1[0]-p0[0])*t
-            y=p0[1]+(p1[1]-p0[1])*t-3.1*math.sin(math.pi*t)
-            c.put(round(x),round(y),"*","white",7)
-    # A soft pulse travels around each form, briefly lighting its nearest edges.
-    for ci, center in enumerate(centers):
-        pulse = .5 + .5 * math.sin(phase * 2 + ci * 1.8)
-        radius = 2 + round(2 * pulse)
-        for dx, dy, glyph in ((0,-radius,"."),(radius,0,"+"),(0,radius,"."),(-radius,0,"+")):
-            c.put(center[0] + dx, center[1] + dy, glyph, "cyan" if pulse > .5 else "violet", 2)
+            t = (frame / FRAMES + k / 3 + link * .18) % 1
+            x = round(start + (end - start) * t)
+            c.put(x, 10, ">" if k == 0 else "*", "gold" if k == 0 else "cyan", 6)
+        for k in range(2):
+            t = (frame / FRAMES + k / 2 + .5) % 1
+            x = round(end - (end - start) * t)
+            c.put(x, 12, "<" if k == 0 else ".", "violet", 5)
+        c.text(start, 15, "REQ", "violet", 5)
+        c.text(end - 3, 15, "RES", "violet", 5)
+
+    c.text(23, 18, "JAVA  *  SPRING BOOT  *  REST APIs  *  DATABASES", "cyan", 8)
     return c
 
 
 def torus_frame(frame: int) -> Canvas:
-    c=Canvas()
-    phase=2*math.pi*frame/FRAMES
-    # Stable star field behind the rotating, shaded ASCII torus.
-    seeded_stars(c, phase, 65)
-    zbuf=[[float("inf") for _ in range(COLS)] for _ in range(ROWS)]
-    ramp=" .,:-=+*#%@"
-    a=phase
-    b=phase
-    d=phase*2
-    major,minor=1.32,.56
-    for ti in range(72):
-        theta=2*math.pi*ti/72
-        ct,st=math.cos(theta),math.sin(theta)
-        for pi in range(32):
-            phi=2*math.pi*pi/32
-            cp,sp=math.cos(phi),math.sin(phi)
-            # Face the torus opening toward the viewer for a clear ring silhouette.
-            p=((major+minor*cp)*ct, (major+minor*cp)*st, minor*sp)
-            n=(cp*ct,cp*st,sp)
-            p=rotate3(p,a,b,d); n=rotate3(n,a,b,d)
-            x,y,z=project(p,(50,10),24,12)
-            ix,iy=round(x),round(y)
-            if not (0<=ix<COLS and 0<=iy<ROWS): continue
-            if z<zbuf[iy][ix]:
-                zbuf[iy][ix]=z
-                light=clamp(.12+.88*max(0,n[0]*.35+n[1]*.42+n[2]*.84))
-                index=min(len(ramp)-1,int(light*(len(ramp)-1)))
-                char=ramp[index]
-                col="pink" if p[0]<-.2 and light>.45 else ("cyan" if light>.64 else ("blue" if light>.36 else "indigo"))
-                c.put(ix,iy,char,col,4)
-    # Two orbiting satellites punctuate the ring and make rotation legible.
-    for k in range(2):
-        ang=phase*(1 if k==0 else -1)+k*math.pi
-        x=50+34*math.cos(ang)
-        y=10+7*math.sin(ang)
-        c.put(round(x),round(y),"@" if k==0 else "*","gold" if k==0 else "white",8)
-        for tail in range(1,5):
-            tx=x-tail*math.sin(ang)*.9
-            ty=y+tail*math.cos(ang)*.35
-            c.put(round(tx),round(ty),"." if tail>2 else "+","violet",3)
-    # A faint, wide orbit adds scale and makes the ring's rotation easier to read.
-    for i in range(100):
-        ang = 2 * math.pi * i / 100 + phase * .35
-        x = 50 + 39 * math.cos(ang)
-        y = 10 + 8 * math.sin(ang)
-        if i % 4 == 0:
-            c.put(round(x), round(y), "." if i % 8 else "+", "indigo", 1)
-    # Distant dust drifts past the torus instead of sitting perfectly still.
-    for i in range(28):
-        x = int((i * 43 + frame * (0.25 + i % 5 * .04)) % COLS)
-        y = 2 + (i * 11 + int(2 * math.sin(phase + i))) % 16
-        if zbuf[y][x] == float("inf"):
-            c.put(x, y, "*" if i % 11 == 0 else ".", "white" if i % 9 == 0 else "indigo", 2)
+    c = Canvas()
+    phase = 2 * math.pi * frame / FRAMES
+    c.text(3, 2, "SELECTED WORK  /  BUILT TO BE USEFUL", "white", 9)
+    panels = [(1, "EVENT MANAGEMENT", "JAVA + DATABASE"),
+              (25, "ATTENDANCE AUTO", "BARCODE FLOW"),
+              (49, "LAB DATABASE", "SQL + RESOURCES"),
+              (73, "MAGIC PAINTS", "PHP + WEB")]
+    for i, (x, title, stack) in enumerate(panels):
+        pulse = .5 + .5 * math.sin(phase + i * math.pi / 2)
+        edge = "cyan" if pulse > .58 else "blue"
+        right, top, bottom = x + 21, 5, 17
+        c.line(x, top, right, top, edge, "-", 3)
+        c.line(x, bottom, right, bottom, edge, "-", 3)
+        c.line(x, top, x, bottom, edge, "|", 3)
+        c.line(right, top, right, bottom, edge, "|", 3)
+        for px, py in ((x,top),(right,top),(x,bottom),(right,bottom)):
+            c.put(px, py, "+", "white", 4)
+        c.text(x + 2, 15, title, "white", 8)
+        c.text(x + 2, 18, stack, "cyan" if pulse > .5 else "violet", 7)
+
+        # Four compact ASCII icons represent the actual README projects.
+        if i == 0:  # Events calendar
+            c.text(x + 7, 7, "+----------+", "violet", 5)
+            c.text(x + 7, 8, "|  EVENT   |", "cyan", 5)
+            c.text(x + 7, 9, "+----------+", "violet", 5)
+            c.text(x + 8, 10, "| 12 | 18 |", "white", 5)
+            c.text(x + 8, 11, "| 20 | 27 |", "white", 5)
+            c.text(x + 7, 12, "+----------+", "violet", 5)
+        elif i == 1:  # Barcode attendance scan
+            c.text(x + 5, 7, ".------------.", "violet", 5)
+            c.text(x + 5, 8, "| ||| || ||| |", "white", 5)
+            c.text(x + 5, 9, "| || ||| ||| |", "cyan", 5)
+            c.text(x + 5, 10, "| ||| || ||| |", "white", 5)
+            c.text(x + 5, 11, "'------------'", "violet", 5)
+            scan = x + 6 + round(10 * ((frame % 30) / 29))
+            c.line(scan, 7, scan, 11, "gold", "|", 7)
+        elif i == 2:  # Database / equipment shelves
+            for row, glyph in enumerate((".==========.", "| [##] [##] |", "| [##] [  ] |", "'==========''")):
+                c.text(x + 5, 8 + row, glyph, "cyan" if row % 2 else "violet", 5)
+            c.text(x + 9, 13, "LAB DB", "white", 5)
+        else:  # Paint brush
+            c.text(x + 6, 7, "~~~~~####", "pink", 5)
+            c.text(x + 9, 8, "\\  ||", "white", 5)
+            c.text(x + 10, 9, "\\ ||", "cyan", 5)
+            c.text(x + 11, 10, "\\||", "white", 5)
+            c.text(x + 12, 11, "\\|", "pink", 5)
+            c.text(x + 8, 12, "[ PAINT ]", "violet", 5)
     return c
 
 
@@ -365,6 +340,7 @@ def landscape_frame(frame: int) -> Canvas:
     phase=2*math.pi*frame/FRAMES
     seeded_stars(c,phase,75)
     draw_planet(c,23,5.0,6.2,3.6,phase,False)
+    c.text(61, 2, "KERALA  /  WESTERN GHATS", "cyan", 7)
     # Slow bird silhouettes move in a loose formation above the ridge.
     for i in range(5):
         bx = int((61 + i * 5 + frame * .18) % (COLS - 4))
@@ -427,6 +403,14 @@ def landscape_frame(frame: int) -> Canvas:
         for dx in range(-width,width+1):
             if math.sin(phase+dx*1.2+y)>.2:
                 c.put(reflection+dx,y,"~","gold" if dx==0 else "teal",7)
+    # A pair of coconut palms roots the moonlit landscape in Kerala.
+    for base_x, top_y in ((5, 11), (94, 10)):
+        for step in range(6):
+            c.put(base_x + step // 3, top_y + step, "|", "teal", 7)
+        for dx, dy, glyph in ((-4,1,"/"),(-3,0,"/"),(-2,0,"/"),(-1,1,"/"),
+                              (1,1,"\\"),(2,0,"\\"),(3,0,"\\"),(4,1,"\\"),
+                              (-1,-1,"\\"),(1,-1,"/")):
+            c.put(base_x + dx, top_y + dy, glyph, "teal", 7)
     return c
 
 
@@ -450,19 +434,19 @@ def signoff_frame(frame: int) -> Canvas:
         tx=50+31*math.cos(old)
         ty=9+7*math.sin(old)
         c.put(round(tx),round(ty),"+" if tail<4 else ".","pink" if tail<5 else "violet",7-tail//3)
-    c.text(4,16,"THANK YOU FOR VISITING", "cyan",9)
-    c.text(4,18,"KEEP MAKING THINGS THAT MATTER", "violet",9)
+    c.text(4,16,"THANKS FOR STOPPING BY", "cyan",9)
+    c.text(4,18,"JESTIN SHAJI  /  KERALA, INDIA", "violet",9)
     c.text(4,15,"~  *  ~  *  ~  *  ~  *  ~", "indigo",5)
     c.text(4,19,"<================================>", "indigo",5)
     return c
 
 
 SCENES = {
-    "ascii-coder.gif": ("Cyberpunk night city in animated ASCII", city_frame),
-    "ascii-pipeline.gif": ("Rotating interconnected ASCII geometry with flowing particles", network_frame),
-    "ascii-projects.gif": ("A shaded 3D ASCII torus rotating in space", torus_frame),
-    "ascii-lofi.gif": ("Quiet ASCII mountains, full moon, drifting clouds and lake", landscape_frame),
-    "ascii-signoff.gif": ("A small orbiting ASCII planet and closing message", signoff_frame),
+    "ascii-coder.gif": ("ASCII night scene introducing Jestin Shaji, Java backend developer in Kerala", city_frame),
+    "ascii-pipeline.gif": ("ASCII Java backend flow from REST API through Spring Boot to a database", network_frame),
+    "ascii-projects.gif": ("ASCII showcase of Jestin's event, attendance, lab database, and painting projects", torus_frame),
+    "ascii-lofi.gif": ("Relaxing ASCII moonlit Kerala landscape with Western Ghats, palms, and lake", landscape_frame),
+    "ascii-signoff.gif": ("ASCII orbiting planet with a thank-you from Jestin in Kerala", signoff_frame),
 }
 
 with tempfile.TemporaryDirectory(prefix="jestin-ascii-") as tmp:
